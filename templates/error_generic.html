@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}{{ error_code }} · {{ error_title }} | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block content %}
+<section class="auth-card compact-card auth-state-card" role="alert">
+  <span class="auth-page-icon is-error">{{ icon("alert") }}</span>
+  <p class="eyebrow">TERJADI GANGGUAN · {{ error_code }}</p>
+  <h1 class="h3">{{ error_title }}</h1>
+  <p>{{ error_message }}</p>
+  <div class="d-flex flex-wrap gap-2">
+    {% if current_user.is_authenticated %}
+    <a class="btn btn-emerald" href="{{ url_for('index') }}">{{ icon("chevron-left") }} Kembali ke dashboard</a>
+    {% else %}
+    <a class="btn btn-emerald" href="{{ url_for('auth.login') }}">{{ icon("chevron-left") }} Kembali ke halaman masuk</a>
+    {% endif %}
+    <button class="btn btn-outline-secondary" type="button" onclick="window.history.back()">Kembali</button>
+  </div>
+</section>
+{% endblock %}

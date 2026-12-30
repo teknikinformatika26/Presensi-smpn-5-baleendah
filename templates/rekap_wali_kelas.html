@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block title %}Rekapitulasi Presensi {{ report.school_class.name }} | SMP Negeri 5 Baleendah{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/school.css') }}?v=20261227">
+{% endblock %}
+{% block content %}
+{% set school_class = report.school_class %}
+{% set filters = report.filters %}
+{% set selected = report.selected_subject_summary %}
+<section class="school-feature">
+  <form method="get" class="recap-filter-panel" aria-label="Filter rekap presensi">
+    <div class="recap-filter-grid">
+      <div class="recap-filter-field">
+        <label for="filter-from">Tanggal mulai</label>
+        <input class="form-control" type="date" id="filter-from" name="date_from" value="{{ request.args.get('date_from', '') }}">
+      </div>
+      <div class="recap-filter-field">
+        <label for="filter-to">Tanggal akhir</label>
+        <input class="form-control" type="date" id="filter-to" name="date_to" value="{{ request.args.get('date_to', '') }}">
+      </div>
+      <div class="recap-filter-field"><label for="filter-subject">Mata pelajaran</label><select class="form-select" id="filter-subject" name="subject"><option value="">Pilih mata pelajaran</option>{% for subject in report.subject_options %}<option value="{{ subject }}" {{ "selected" if filters.subject == subject else "" }}>{{ subject }}</option>{% endfor %}</select></div>
+      <div class="recap-filter-field"><label for="filter-semester">Semester</label><select class="form-select" id="filter-semester" name="semester"><option value="">Semua semester</option><option value="GANJIL" {{ "selected" if filters.semester == "GANJIL" else "" }}>Ganjil</option><option value="GENAP" {{ "selected" if filters.semester == "GENAP" else "" }}>Genap</option></select></div>
+    </div>
+    <div class="recap-filter-actions"><button class="btn btn-emerald" type="submit">Terapkan</button><a class="btn btn-outline-secondary" href="{{ url_for('school.attendance_report') }}">Reset</a></div>
+  </form>
+
+  <div class="d-flex flex-wrap gap-2 mt-3 recap-downloads" aria-label="Unduh laporan presensi">
+    <a class="btn btn-outline-success" href="{{ url_for('school.export_class_attendance_workbook', date_from=filters.date_from.isoformat(), date_to=filters.date_to.isoformat(), semester=filters.semester, subject=filters.subject) }}">{{ icon("spreadsheet") }} Excel</a>
+    <a class="btn btn-outline-danger" href="{{ url_for('school.export_class_attendance_pdf', date_from=filters.date_from.isoformat(), date_to=filters.date_to.isoformat(), semester=filters.semester, subject=filters.subject) }}">{{ icon("file-pdf") }} PDF</a>
+    <a class="btn btn-outline-primary" href="{{ url_for('school.export_class_attendance_csv', date_from=filters.date_from.isoformat(), date_to=filters.date_to.isoformat(), semester=filters.semester, subject=filters.subject) }}">{{ icon("file-csv") }} CSV</a>
+  </div>
+
+  {% if report.duplicate_session_count or report.duplicate_student_entries or report.invalid_student_records or report.invalid_status_records or report.unmatched_schedule_records or report.non_school_day_records %}
+  <div class="alert alert-warning mt-3" role="status">
+    Data yang perlu ditinjau: {{ report.duplicate_session_count }} sesi duplikat tidak dihitung ulang, {{ report.unmatched_schedule_records }} catatan presensi tidak cocok dengan jadwal resmi, {{ report.non_school_day_records }} catatan pada hari libur tidak dihitung, {{ report.duplicate_student_entries }} entri siswa berulang, {{ report.invalid_student_records }} siswa tidak cocok dengan daftar kelas, dan {{ report.invalid_status_records }} status tidak valid tidak dimasukkan. Data sumber tidak diubah.
+  </div>
+  {% endif %}
+
+  <section class="recap-section">
+    <h2>Ringkasan Per Mata Pelajaran</h2>
+    <div class="table-responsive">
+      <table class="table table-sm table-hover align-middle recap-table">
+        <thead><tr><th scope="col">No.</th><th scope="col">Mata Pelajaran</th><th scope="col">Guru Pengajar</th><th scope="col">Sesi Terisi</th><th scope="col">Belum Diisi</th><th scope="col">Belum Jatuh Tempo</th><th scope="col">Hadir</th><th scope="col">Sakit</th><th scope="col">Izin</th><th scope="col">Alpa</th><th scope="col">Hadir (%)</th></tr></thead>
+        <tbody>
+        {% for item in report.subject_summaries %}
+        <tr>
+          <td>{{ loop.index }}</td><td>{{ item.subject }}</td><td>{{ item.teacher_name }}</td>
+          <td>{{ item.sessions }}</td><td>{{ item.overdue }}</td><td>{{ item.upcoming }}</td>
+          <td>{{ item.counts.H }}</td><td>{{ item.counts.S }}</td><td>{{ item.counts.I }}</td><td>{{ item.counts.A }}</td>
+          <td>{{ (item.percentage|string ~ "%") if item.percentage is not none else "—" }}</td>
+        </tr>
+        {% else %}
+        <tr><td colspan="11" class="text-center text-muted">Tidak ada jadwal mata pelajaran untuk filter ini.</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  {% if selected %}
+  <section class="recap-section" aria-labelledby="selected-subject-title">
+    <h2 id="selected-subject-title">{{ selected.subject }} · {{ selected.teacher_name }}</h2>
+    <p class="small text-muted">Ringkasan hanya menghitung presensi mata pelajaran terpilih. Sesi yang belum diisi tidak menambah status Alpa.</p>
+    <div class="recap-stat-grid" aria-label="Ringkasan mata pelajaran terpilih">
+      <article class="recap-stat"><span>Total siswa</span><strong>{{ report.student_count }}</strong></article>
+      <article class="recap-stat"><span>Sesi terisi</span><strong>{{ selected.sessions }}</strong></article>
+      <article class="recap-stat"><span>Catatan presensi terisi</span><strong>{{ selected.filled_records }}</strong></article>
+      <article class="recap-stat"><span>Persentase hadir</span><strong>{{ (selected.percentage|string ~ "%") if selected.percentage is not none else "—" }}</strong></article>
+      <article class="recap-stat status-h"><span>Hadir</span><strong>{{ selected.counts.H }}</strong></article>
+      <article class="recap-stat status-s"><span>Sakit</span><strong>{{ selected.counts.S }}</strong></article>
+      <article class="recap-stat status-i"><span>Izin</span><strong>{{ selected.counts.I }}</strong></article>
+      <article class="recap-stat status-a"><span>Alpa</span><strong>{{ selected.counts.A }}</strong></article>
+    </div>
+
+    <div class="table-responsive">
+      <table class="table table-sm table-hover align-middle recap-table">
+        <thead><tr><th scope="col">No.</th><th scope="col">NIS</th><th scope="col">Nama Siswa</th><th scope="col">Hadir</th><th scope="col">Sakit</th><th scope="col">Izin</th><th scope="col">Alpa</th><th scope="col">Total</th><th scope="col">Hadir (%)</th></tr></thead>
+        <tbody>
+        {% for student in selected.students %}
+        <tr>
+          <td>{{ loop.index }}</td><td>{{ student.nis }}</td><td>{{ student.name }}</td>
+          <td>{{ student.counts.H if student.total else "—" }}</td><td>{{ student.counts.S if student.total else "—" }}</td><td>{{ student.counts.I if student.total else "—" }}</td><td>{{ student.counts.A if student.total else "—" }}</td>
+          <td>{{ student.total if student.total else "—" }}</td><td>{{ (student.percentage|string ~ "%") if student.percentage is not none else "—" }}</td>
+        </tr>
+        {% else %}
+        <tr><td colspan="9" class="text-center text-muted">Belum ada siswa aktif pada kelas ini.</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="h6 mt-4">Detail sesi presensi · {{ selected.subject }}</h3>
+    {% for attendance_session in selected.sessions_list %}
+    <details class="recap-detail">
+      <summary>{{ attendance_session.date_value.strftime("%d-%m-%Y") }} · {{ attendance_session.weekday_name }} · {{ attendance_session.period_label }} · {{ attendance_session.time_label }}</summary>
+      <div class="table-responsive mt-3">
+        <table class="table table-sm align-middle">
+          <thead><tr><th scope="col">No.</th><th scope="col">NIS</th><th scope="col">Nama Siswa</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+          {% for student in report.roster %}
+          {% set status = attendance_session.student_statuses.get(student._id|string, "Belum diisi") %}
+          <tr><td>{{ loop.index }}</td><td>{{ student.nis }}</td><td>{{ student.name }}</td><td><span class="status-code{% if status in ['H', 'S', 'I', 'A'] %} status-{{ status|lower }}{% endif %}">{{ report.status_names.get(status, status) }}</span></td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+    {% else %}
+    <p class="small text-muted">Belum ada sesi presensi tersimpan untuk mata pelajaran ini.</p>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+</section>
+{% endblock %}

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Data Guru | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/school.css') }}?v=20261227">
+{% endblock %}
+{% block content %}
+<section class="school-feature">
+  {% set admin_tab_group = "teachers" %}
+  {% include "_admin_subnav.html" %}
+  <div class="feature-heading">
+    <div>
+      <p class="muted mb-0">{{ teachers|length }} guru ditampilkan.</p>
+    </div>
+  </div>
+  <form method="get" class="feature-filters">
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="search-teacher">Cari nama guru</label>
+      <input class="form-control" id="search-teacher" name="q" value="{{ search }}" placeholder="Cari nama guru">
+    </div>
+    <button class="btn btn-emerald" type="submit">Cari</button>
+  </form>
+  <div class="table-responsive desktop-feature-table">
+    <table class="table table-hover align-middle feature-table">
+      <thead><tr><th scope="col">Nama</th><th scope="col">Status</th></tr></thead>
+      <tbody>
+      {% for teacher in teachers %}
+      <tr><td>{{ teacher.name }}</td><td><span class="badge {{ 'text-bg-success' if teacher.active else 'text-bg-secondary' }}">{{ "Aktif" if teacher.active else "Nonaktif" }}</span></td></tr>
+      {% else %}
+      <tr><td colspan="2" class="text-center py-4">Guru tidak ditemukan.</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="mobile-data-list" aria-label="Daftar guru">
+    {% for teacher in teachers %}
+    <article class="mobile-data-card">
+      <strong>{{ teacher.name }}</strong>
+      <div class="mobile-card-meta">
+        <span>Status</span><span><span class="badge {{ 'text-bg-success' if teacher.active else 'text-bg-secondary' }}">{{ "Aktif" if teacher.active else "Nonaktif" }}</span></span>
+      </div>
+    </article>
+    {% else %}
+    <div class="alert alert-light border">Guru tidak ditemukan.</div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

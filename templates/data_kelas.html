@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Data Kelas | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/school.css') }}?v=20261227">
+{% endblock %}
+{% block content %}
+<section class="school-feature">
+  {% set admin_tab_group = "classes" %}
+  {% include "_admin_subnav.html" %}
+  <div class="feature-heading">
+    <div>
+      <p class="muted mb-0">19 kelas aktif dengan jumlah siswa dan wali kelas.</p>
+    </div>
+  </div>
+  <div class="table-responsive desktop-feature-table">
+    <table class="table table-hover align-middle feature-table">
+      <thead><tr><th scope="col">Kelas</th><th scope="col">Tingkat</th><th scope="col">Jumlah siswa</th><th scope="col">Wali kelas</th></tr></thead>
+      <tbody>
+      {% for school_class in classes %}
+      <tr>
+        <td>{{ school_class.name }}</td>
+        <td>{{ school_class.grade }}</td>
+        <td>{{ school_class.student_count }}</td>
+        <td>{{ school_class.homeroom_name or "Belum ditetapkan" }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="4" class="text-center py-4">Belum ada data kelas.</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="mobile-data-list" aria-label="Daftar kelas">
+    {% for school_class in classes %}
+    <article class="mobile-data-card">
+      <strong>Kelas {{ school_class.name }}</strong>
+      <div class="mobile-card-meta">
+        <span>Tingkat</span><span>{{ school_class.grade }}</span>
+        <span>Jumlah siswa</span><span>{{ school_class.student_count }}</span>
+        <span>Wali kelas</span><span>{{ school_class.homeroom_name or "Belum ditetapkan" }}</span>
+      </div>
+    </article>
+    {% else %}
+    <div class="alert alert-light border">Belum ada data kelas.</div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,10 @@
+Flask
+Flask-Login
+Flask-WTF
+WTForms
+pymongo[srv]
+python-dotenv
+openpyxl
+reportlab
+Pillow
+tzdata

@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Mata Pelajaran | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/school.css') }}?v=20261227">
+{% endblock %}
+{% block content %}
+<section class="school-feature">
+  {% set admin_tab_group = "schedule" %}
+  {% include "_admin_subnav.html" %}
+  <div class="feature-heading">
+    <div>
+      <p class="muted mb-0">{{ subjects|length }} mata pelajaran resmi.</p>
+    </div>
+  </div>
+  <div class="table-responsive desktop-feature-table">
+    <table class="table table-hover align-middle feature-table">
+      <thead><tr><th scope="col">Kode</th><th scope="col">Mata pelajaran</th><th scope="col">Slot jadwal</th></tr></thead>
+      <tbody>
+      {% for subject in subjects %}
+      <tr><td>{{ subject.code }}</td><td>{{ subject.name }}</td><td>{{ subject.schedule_count }}</td></tr>
+      {% else %}
+      <tr><td colspan="3" class="text-center py-4">Belum ada data mata pelajaran.</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="mobile-data-list" aria-label="Daftar mata pelajaran">
+    {% for subject in subjects %}
+    <article class="mobile-data-card">
+      <strong>{{ subject.name }}</strong>
+      <div class="mobile-card-meta">
+        <span>Kode</span><span>{{ subject.code }}</span>
+        <span>Slot jadwal</span><span>{{ subject.schedule_count }}</span>
+      </div>
+    </article>
+    {% else %}
+    <div class="alert alert-light border">Belum ada data mata pelajaran.</div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

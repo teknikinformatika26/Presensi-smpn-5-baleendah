@@ -1,0 +1,5089 @@
+{
+  "academic_year": "2026/2027",
+  "source_file": "Data Base Presensi Siswa semester 1 2026-2027.xlsx",
+  "student_count": 726,
+  "students": [
+    {
+      "class_name": "7A",
+      "nis": "26277002",
+      "name": "Abyan Al Khalifi",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277009",
+      "name": "Adzra Hasya Kamila",
+      "gender": "P",
+      "roll_number": 2
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277011",
+      "name": "Afizah Qathrun Nada",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277012",
+      "name": "Agisni Maulida",
+      "gender": "P",
+      "roll_number": 4
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277015",
+      "name": "Ainun Nurhapipah",
+      "gender": "P",
+      "roll_number": 5
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277020",
+      "name": "Alby Naufal Pradipta",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277029",
+      "name": "Amelia",
+      "gender": "P",
+      "roll_number": 7
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277030",
+      "name": "Amira Shakira Setiana",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277047",
+      "name": "Chairul Moch. Fazri",
+      "gender": "L",
+      "roll_number": 9
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277053",
+      "name": "Derry Agustriansyah",
+      "gender": "L",
+      "roll_number": 10
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277060",
+      "name": "Dinda Cyntia Ayu",
+      "gender": "P",
+      "roll_number": 11
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277070",
+      "name": "Erryandra Aqiilah Tristiyadi",
+      "gender": "P",
+      "roll_number": 12
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277075",
+      "name": "Firda Fitriya Dinata",
+      "gender": "P",
+      "roll_number": 13
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277229",
+      "name": "Humaimah Elaine",
+      "gender": "P",
+      "roll_number": 14
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277096",
+      "name": "Intan Nursyifa Aulia",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277097",
+      "name": "Iqbal Muhammad Fakhri",
+      "gender": "L",
+      "roll_number": 16
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277113",
+      "name": "Luvina Hasna Raihanah",
+      "gender": "P",
+      "roll_number": 17
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277115",
+      "name": "M. Fathan Gumilar",
+      "gender": "L",
+      "roll_number": 18
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277117",
+      "name": "Mochhamad Ilyas",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277119",
+      "name": "Mugni Nur Aprilia",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277120",
+      "name": "Muhamad Adit",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277122",
+      "name": "Muhamad Deris Aldiansyah",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277129",
+      "name": "Muhammad Azhar El Shaarawy",
+      "gender": "L",
+      "roll_number": 23
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277132",
+      "name": "Muhammad Fahri",
+      "gender": "L",
+      "roll_number": 24
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277140",
+      "name": "Mutiara Siti Azahra",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277155",
+      "name": "Nisa Nur Oktaviani",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277230",
+      "name": "Qilbi Sidqi Nasqia",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277168",
+      "name": "Raisya Zahra",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277174",
+      "name": "Reihan Arsyad Fadhillah",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277175",
+      "name": "Reihan Fauzi Lesmana",
+      "gender": "L",
+      "roll_number": 30
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277176",
+      "name": "Reka Dwika Putra Wijaya",
+      "gender": "L",
+      "roll_number": 31
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277182",
+      "name": "Rizki Rasyid Muttaqien",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277183",
+      "name": "Rizky Fadilah",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277185",
+      "name": "Rosa Gama",
+      "gender": "P",
+      "roll_number": 34
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277188",
+      "name": "Salman Rohmansyah Iskandar",
+      "gender": "L",
+      "roll_number": 35
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277212",
+      "name": "Tasya Anggraeni Salsabila",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277213",
+      "name": "Taufik Murdiana",
+      "gender": "L",
+      "roll_number": 37
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277215",
+      "name": "Vela Adelia Mirjaeni",
+      "gender": "P",
+      "roll_number": 38
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277216",
+      "name": "Vika Rastiani",
+      "gender": "P",
+      "roll_number": 39
+    },
+    {
+      "class_name": "7A",
+      "nis": "26277223",
+      "name": "Zanum",
+      "gender": "P",
+      "roll_number": 40
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277006",
+      "name": "Aditya Rifqi Hamizan",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277014",
+      "name": "Ahsan Putra Ramdani",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277017",
+      "name": "Aisyah Aprilia Jasmine",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277019",
+      "name": "Al Fath Mi'raj",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277022",
+      "name": "Aldiyansah",
+      "gender": "L",
+      "roll_number": 5
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277027",
+      "name": "Alka Almuzaqy",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277035",
+      "name": "Arief Gunawan",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277038",
+      "name": "Asmonika Junila Krisnalita",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277041",
+      "name": "Azzahra Jihan Sholehah",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277043",
+      "name": "Bilal Alfarizky Putra",
+      "gender": "L",
+      "roll_number": 10
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277044",
+      "name": "Cahya Sukma",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277046",
+      "name": "Cece Rizki Al Gozhali",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277048",
+      "name": "Daiyan Afkar",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277061",
+      "name": "Dwi Q'rey Nurmala Putri Umbara",
+      "gender": "P",
+      "roll_number": 14
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277073",
+      "name": "Fathan Al-Dzacky Iswahyudi",
+      "gender": "L",
+      "roll_number": 15
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277082",
+      "name": "Habib Fajar Sidiq",
+      "gender": "L",
+      "roll_number": 16
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277098",
+      "name": "Iqbal Tawekal Ginas Tiar",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277127",
+      "name": "Muhammad Albi Fikri",
+      "gender": "L",
+      "roll_number": 18
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277144",
+      "name": "Nadifha Maulidina Putri",
+      "gender": "P",
+      "roll_number": 19
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277147",
+      "name": "Naira Sabila Arumi",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277149",
+      "name": "Nasyaqila Azahra",
+      "gender": "P",
+      "roll_number": 21
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277152",
+      "name": "Nazilla Rizqia",
+      "gender": "P",
+      "roll_number": 22
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277153",
+      "name": "Nazira Nurmajid",
+      "gender": "P",
+      "roll_number": 23
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277154",
+      "name": "Nazwa Shapira",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277159",
+      "name": "Putri Anggraini",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277160",
+      "name": "Qisya Rizki Syafira",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277161",
+      "name": "Qori Nafisa",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277164",
+      "name": "Raffi Juna Subarna",
+      "gender": "L",
+      "roll_number": 28
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277169",
+      "name": "Raka Perdana Putra Wijaya",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277171",
+      "name": "Ratna Dewati Zahra Na'imah",
+      "gender": "P",
+      "roll_number": 30
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277172",
+      "name": "Rayhan Febriansyah",
+      "gender": "L",
+      "roll_number": 31
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277178",
+      "name": "Renditya Rahman",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277197",
+      "name": "Shania Aprila Radhani",
+      "gender": "P",
+      "roll_number": 33
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277200",
+      "name": "Silfi Sulistiani",
+      "gender": "P",
+      "roll_number": 34
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277202",
+      "name": "Siti Gugah Nur Cahya",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "7B",
+      "nis": "25267229",
+      "name": "Sri Febriyanti",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277205",
+      "name": "Sri Oktaviani",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277218",
+      "name": "Widia Febrianti",
+      "gender": "P",
+      "roll_number": 38
+    },
+    {
+      "class_name": "7B",
+      "nis": "26277227",
+      "name": "Zihan Kamila Rahma",
+      "gender": "P",
+      "roll_number": 39
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277001",
+      "name": "Abib Habibi Zamzami",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277010",
+      "name": "Afandi Dwi Wahyudi",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277016",
+      "name": "Aira Putri Ananda Rahmat",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277028",
+      "name": "Altamira Putri Imwan",
+      "gender": "P",
+      "roll_number": 4
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277032",
+      "name": "Aqila Az Zahra Nurul Arifa",
+      "gender": "P",
+      "roll_number": 5
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277036",
+      "name": "Arifin Ilham",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277055",
+      "name": "Deswita Putri Asmara",
+      "gender": "P",
+      "roll_number": 7
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277059",
+      "name": "Dhafin Azka Al-Khalifi",
+      "gender": "L",
+      "roll_number": 8
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277065",
+      "name": "Ekisya Sabila",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277067",
+      "name": "Enur Holipah",
+      "gender": "P",
+      "roll_number": 10
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277068",
+      "name": "Erik Qabil",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277072",
+      "name": "Fadly Firmansyah",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277233",
+      "name": "Hafidz Rafie Rabbani",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277087",
+      "name": "Hani Yasmin Khailah",
+      "gender": "P",
+      "roll_number": 14
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277091",
+      "name": "Hillda Yumna Fariha",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277093",
+      "name": "Husna Khoerunisa",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277094",
+      "name": "Ilham Fairus",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277095",
+      "name": "Intan Nur Ramadhan",
+      "gender": "P",
+      "roll_number": 18
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277106",
+      "name": "Laurent Al Drin Al Ghifari",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277112",
+      "name": "Lusyana Crysty",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277128",
+      "name": "Muhammad Alfaridzi",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277134",
+      "name": "Muhammad Hasbi",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277136",
+      "name": "Muhammad Miki Kandaga",
+      "gender": "L",
+      "roll_number": 23
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277156",
+      "name": "Oktavia Anggraeni",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277157",
+      "name": "Parko Afrio",
+      "gender": "L",
+      "roll_number": 25
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277163",
+      "name": "Raden Atha Rasyid Akbar",
+      "gender": "L",
+      "roll_number": 26
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277173",
+      "name": "Redi Prasetia",
+      "gender": "L",
+      "roll_number": 27
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277179",
+      "name": "Revani Oktaria",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "7C",
+      "nis": "25267195",
+      "name": "Ridwan Apriadi",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277186",
+      "name": "Ryani Zahirah",
+      "gender": "P",
+      "roll_number": 30
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277191",
+      "name": "Sandi Ramadan",
+      "gender": "L",
+      "roll_number": 31
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277192",
+      "name": "Sandrina Ramadani Putri",
+      "gender": "P",
+      "roll_number": 32
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277194",
+      "name": "Satria Rafa Nur Fariz",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277195",
+      "name": "Satria Wisnu Bramantio",
+      "gender": "L",
+      "roll_number": 34
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277199",
+      "name": "Shofa Mustika Agisni",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277206",
+      "name": "Sri Rahayu",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277207",
+      "name": "Suci Rahmawati",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277219",
+      "name": "Widia Fitri",
+      "gender": "P",
+      "roll_number": 38
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277224",
+      "name": "Zaskia Nor Melsany",
+      "gender": "P",
+      "roll_number": 39
+    },
+    {
+      "class_name": "7C",
+      "nis": "26277226",
+      "name": "Zhalva Widi",
+      "gender": "L",
+      "roll_number": 40
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277003",
+      "name": "Adhelia Salwa",
+      "gender": "P",
+      "roll_number": 1
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277007",
+      "name": "Adlan Altamis",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277008",
+      "name": "Adlena Alexis",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277018",
+      "name": "Al Fahri Kurniawan",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277024",
+      "name": "Alfajri Batara Kanigara",
+      "gender": "L",
+      "roll_number": 5
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277033",
+      "name": "Aqila Nur Mufidah",
+      "gender": "P",
+      "roll_number": 6
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277039",
+      "name": "Asri Muzaematul Marwa",
+      "gender": "P",
+      "roll_number": 7
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277040",
+      "name": "Az Zahra Absaila",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277042",
+      "name": "Batara Rangga",
+      "gender": "L",
+      "roll_number": 9
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277064",
+      "name": "Eki Bayhaqi",
+      "gender": "L",
+      "roll_number": 10
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277069",
+      "name": "Erika Rahma",
+      "gender": "P",
+      "roll_number": 11
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277071",
+      "name": "Fadlan Ferdiansyah",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277076",
+      "name": "Firman Anugrah Ramadhan",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277078",
+      "name": "Frianka Jingga",
+      "gender": "P",
+      "roll_number": 14
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277086",
+      "name": "Hana Zahra Uzma",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277090",
+      "name": "Hasna Aulia Maulida",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277099",
+      "name": "Iqbal Tri Pabian",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277101",
+      "name": "Kelvin Gunawan Putra",
+      "gender": "L",
+      "roll_number": 18
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277107",
+      "name": "Lea Jean Azhari",
+      "gender": "P",
+      "roll_number": 19
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277108",
+      "name": "Leitisya Naura Mutiara",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277111",
+      "name": "Lukman Abdulloh",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277121",
+      "name": "Muhamad Aswan Al Mubarok",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277135",
+      "name": "Muhammad Ikhsan Maulana",
+      "gender": "L",
+      "roll_number": 23
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277138",
+      "name": "Muthia Rahma Azani",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277150",
+      "name": "Naura Putri Utami",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277151",
+      "name": "Nayya Putri Salsabilla",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277162",
+      "name": "Queenshayra Sidqia",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277167",
+      "name": "Raisha Aqila Maulana",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277177",
+      "name": "Rendi Ramdan",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277180",
+      "name": "Rifal Maulana Ibrahim",
+      "gender": "L",
+      "roll_number": 30
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277203",
+      "name": "Siti Rohmah Ayatulloh",
+      "gender": "P",
+      "roll_number": 31
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277204",
+      "name": "Sofatul Rahma Farihah",
+      "gender": "P",
+      "roll_number": 32
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277208",
+      "name": "Surya Ramadan",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277209",
+      "name": "Syakina Nur Aulia",
+      "gender": "P",
+      "roll_number": 34
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277214",
+      "name": "Triani Della Nurhabibah",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277217",
+      "name": "Wanda Karunia Putri",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277221",
+      "name": "Yuda Pratama",
+      "gender": "L",
+      "roll_number": 37
+    },
+    {
+      "class_name": "7D",
+      "nis": "26277228",
+      "name": "Zihan Nabila Saveya",
+      "gender": "P",
+      "roll_number": 38
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277021",
+      "name": "Aldin Hijran Pratama",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277031",
+      "name": "Anggina Zahra Thusita",
+      "gender": "P",
+      "roll_number": 2
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277034",
+      "name": "Aquilla Sinar",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277037",
+      "name": "Arkana Raihan Putra",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277045",
+      "name": "Callisa Nur Febriani",
+      "gender": "P",
+      "roll_number": 5
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277232",
+      "name": "Daffa Muhamad Afriza",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277049",
+      "name": "Dandy Oktavian",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277052",
+      "name": "Denia Dwi Cahyani",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277054",
+      "name": "Deswita Dinda Amira",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277056",
+      "name": "Devan Dermawan",
+      "gender": "L",
+      "roll_number": 10
+    },
+    {
+      "class_name": "7E",
+      "nis": "25267052",
+      "name": "Dimas",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277062",
+      "name": "Dzikri Muhammad Hilmi",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277066",
+      "name": "Elmira Anggraeni",
+      "gender": "P",
+      "roll_number": 13
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277074",
+      "name": "Fikri Rafiandra Ihsan",
+      "gender": "L",
+      "roll_number": 14
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277077",
+      "name": "Fitri Rizki Insani",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277079",
+      "name": "Friscila Fitrya",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277080",
+      "name": "Gentha Abdul Riziq Ar Rahman",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277081",
+      "name": "Giyazi Azka Hafiyan",
+      "gender": "L",
+      "roll_number": 18
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277083",
+      "name": "Habibi Restu Rabani",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277084",
+      "name": "Hafiz Razak Syihab",
+      "gender": "L",
+      "roll_number": 20
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277085",
+      "name": "Haidar Affan",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277088",
+      "name": "Haris Hermawan",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277089",
+      "name": "Hasna Alifah",
+      "gender": "P",
+      "roll_number": 23
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277092",
+      "name": "Hisyam Rahadina",
+      "gender": "L",
+      "roll_number": 24
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277100",
+      "name": "Kanaya Berlian Alfaira",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277102",
+      "name": "Keyla Anisabilla",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277103",
+      "name": "Khaira Shafiah Ridna",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277104",
+      "name": "Khalish Reri Almasyah",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277105",
+      "name": "Lais Almahera",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277109",
+      "name": "Lesti Setiawati",
+      "gender": "P",
+      "roll_number": 30
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277110",
+      "name": "Lintang Pramudya",
+      "gender": "P",
+      "roll_number": 31
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277114",
+      "name": "M. Fahri Septiawan",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277116",
+      "name": "Mansur Hidayat",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277125",
+      "name": "Muhamad Tsani Putra",
+      "gender": "L",
+      "roll_number": 34
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277126",
+      "name": "Muhamad Wildansyah",
+      "gender": "L",
+      "roll_number": 35
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277131",
+      "name": "Muhammad Fadil",
+      "gender": "L",
+      "roll_number": 36
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277146",
+      "name": "Naila Aprilia",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277166",
+      "name": "Raisa Revina Putri",
+      "gender": "P",
+      "roll_number": 38
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277184",
+      "name": "Rizky Firdaus Alfarizi",
+      "gender": "L",
+      "roll_number": 39
+    },
+    {
+      "class_name": "7E",
+      "nis": "26277189",
+      "name": "Salsa Setiawati",
+      "gender": "P",
+      "roll_number": 40
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277004",
+      "name": "Adi Akbar Septiana",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277005",
+      "name": "Adi Ramdan",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277013",
+      "name": "Ahmad Nur Rasyid",
+      "gender": "L",
+      "roll_number": 3
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277023",
+      "name": "Alena Azzahra Tanjung",
+      "gender": "P",
+      "roll_number": 4
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277025",
+      "name": "Alfand Habibi Saputra",
+      "gender": "L",
+      "roll_number": 5
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277026",
+      "name": "Alfin Al Fiqri",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277050",
+      "name": "Daniel Bhintara Setiawan",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277051",
+      "name": "Dara Athifa",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277057",
+      "name": "Dewi Raisya Yuningsih",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277058",
+      "name": "Dezan Maulana Ibrahim",
+      "gender": "L",
+      "roll_number": 10
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277063",
+      "name": "Earlyta Arsyfa Salsabila",
+      "gender": "P",
+      "roll_number": 11
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277118",
+      "name": "Moehamad Daffa Febriansyah",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277123",
+      "name": "Muhamad Fajril",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277124",
+      "name": "Muhamad Fuad Hasyim",
+      "gender": "L",
+      "roll_number": 14
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277130",
+      "name": "Muhammad Daflin",
+      "gender": "L",
+      "roll_number": 15
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277133",
+      "name": "Muhammad Ghani Khairy",
+      "gender": "L",
+      "roll_number": 16
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277137",
+      "name": "Muhammad Rayhan S",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277139",
+      "name": "Mutiara Nur Asyifa",
+      "gender": "P",
+      "roll_number": 18
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277141",
+      "name": "Nabila Azrilia Putri",
+      "gender": "P",
+      "roll_number": 19
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277142",
+      "name": "Nabila Puspita Saniah",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277143",
+      "name": "Naca Puspita Dewi Js",
+      "gender": "P",
+      "roll_number": 21
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277145",
+      "name": "Nafisah Al Husna",
+      "gender": "P",
+      "roll_number": 22
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277148",
+      "name": "Nasrul Fathur Rohim",
+      "gender": "L",
+      "roll_number": 23
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277158",
+      "name": "Putri Alifa",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277234",
+      "name": "Qaisarah Shiddqiya Maulidina",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277165",
+      "name": "Rahmat Munawar Abdul Gani",
+      "gender": "L",
+      "roll_number": 26
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277170",
+      "name": "Rasya Anindya Humaira",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277231",
+      "name": "Renata Adinda Zyasmin",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277181",
+      "name": "Rizki Muhamad Fallah",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277187",
+      "name": "Sakhia Nurul Idris",
+      "gender": "P",
+      "roll_number": 30
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277190",
+      "name": "Sandi Aditia",
+      "gender": "L",
+      "roll_number": 31
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277193",
+      "name": "Sandy Rangga Putra",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277196",
+      "name": "Shakira Salsa Mutia Ramadani",
+      "gender": "P",
+      "roll_number": 33
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277198",
+      "name": "Sherin Fitriani Rahayu",
+      "gender": "P",
+      "roll_number": 34
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277201",
+      "name": "Sinatria Putra",
+      "gender": "L",
+      "roll_number": 35
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277210",
+      "name": "Syaqila Zahra Ardianvi",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277211",
+      "name": "Syihab Al Ghifari Pratama",
+      "gender": "L",
+      "roll_number": 37
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277220",
+      "name": "Yasmin Anindya Zahra",
+      "gender": "P",
+      "roll_number": 38
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277222",
+      "name": "Yusril Desnian Anastasya",
+      "gender": "P",
+      "roll_number": 39
+    },
+    {
+      "class_name": "7F",
+      "nis": "26277225",
+      "name": "Zasmin Junita",
+      "gender": "P",
+      "roll_number": 40
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267007",
+      "name": "Agus Mulyana",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267012",
+      "name": "Al Fira Aulia Fauza",
+      "gender": "P",
+      "roll_number": 2
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267016",
+      "name": "Alinka Nurul Azmi",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267017",
+      "name": "Alisya Putri",
+      "gender": "P",
+      "roll_number": 4
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267019",
+      "name": "Almahira Kamilah",
+      "gender": "P",
+      "roll_number": 5
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267264",
+      "name": "Alvia Meyqa Putri Hidayat",
+      "gender": "P",
+      "roll_number": 6
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267027",
+      "name": "Aryan Faeyza Rukmanda",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267030",
+      "name": "Asti Rahmawati",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267031",
+      "name": "Aulia Azzahra",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267036",
+      "name": "Azkia Aulia Salsabila",
+      "gender": "P",
+      "roll_number": 10
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267045",
+      "name": "Danish Khairul Wardhana",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267048",
+      "name": "Desta",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267049",
+      "name": "Devia Arya Putri",
+      "gender": "P",
+      "roll_number": 13
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267058",
+      "name": "Fabrizio Fajar Fadillah",
+      "gender": "L",
+      "roll_number": 14
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267062",
+      "name": "Faisal Nur Aziz",
+      "gender": "L",
+      "roll_number": 15
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267095",
+      "name": "Keika Rizkia Teana",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267135",
+      "name": "Muhammad Al Kian Putra S.",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267137",
+      "name": "Muhammad Alif Aziz",
+      "gender": "L",
+      "roll_number": 18
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267139",
+      "name": "Muhammad Amsyar Rasyid S.",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267141",
+      "name": "Muhammad Fadly Ar-Rohman",
+      "gender": "L",
+      "roll_number": 20
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267142",
+      "name": "Muhammad Iqbal Maulana",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267144",
+      "name": "Muhammad Rayhan Rivano",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267146",
+      "name": "Muhammad Zain Ibrahim S.",
+      "gender": "L",
+      "roll_number": 23
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267147",
+      "name": "Nabila Aprillia",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267148",
+      "name": "Nadina Kamil",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267156",
+      "name": "Natasya Syira Alifia",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267158",
+      "name": "Nathasya Nur Zahra",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267164",
+      "name": "Neymar Muhammad G.",
+      "gender": "L",
+      "roll_number": 28
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267165",
+      "name": "Nindi Najwa R",
+      "gender": "P",
+      "roll_number": 29
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267166",
+      "name": "Noval Ramdhan Saputra",
+      "gender": "L",
+      "roll_number": 30
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267169",
+      "name": "Nur Muhamad",
+      "gender": "L",
+      "roll_number": 31
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267170",
+      "name": "Nur'aeni",
+      "gender": "P",
+      "roll_number": 32
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267171",
+      "name": "Okta Firdi Syaputra J.S.",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267172",
+      "name": "Oryza Rizqi Ramadhani",
+      "gender": "P",
+      "roll_number": 34
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267173",
+      "name": "Pitri",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267174",
+      "name": "Putri Reyas Nur Hafidah",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267175",
+      "name": "Radiva Novianti",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "8A",
+      "nis": "25267176",
+      "name": "Rafa Muhammad Mufti Al H.",
+      "gender": "L",
+      "roll_number": 38
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267022",
+      "name": "Aqila Gading Cempaka",
+      "gender": "P",
+      "roll_number": 1
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267025",
+      "name": "Argi Ihsanputra",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267265",
+      "name": "Bilal Rizky Rayagung",
+      "gender": "L",
+      "roll_number": 3
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267041",
+      "name": "Christian Fabiano Gabriel",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267050",
+      "name": "Dhini Karina Putri",
+      "gender": "P",
+      "roll_number": 5
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267267",
+      "name": "Fabian Mahesa Putra",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267059",
+      "name": "Fadilah Putriasyari",
+      "gender": "P",
+      "roll_number": 7
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267263",
+      "name": "Faiza Shofwa Nurohmah",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267065",
+      "name": "Fakhri Abdurahman Kholiq",
+      "gender": "L",
+      "roll_number": 9
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267068",
+      "name": "Farid Aryan Fadillah",
+      "gender": "L",
+      "roll_number": 10
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267069",
+      "name": "Fasya Eka Lestari",
+      "gender": "P",
+      "roll_number": 11
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267075",
+      "name": "Firlan Lukmanul Hakim",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267101",
+      "name": "Khoriyatun",
+      "gender": "P",
+      "roll_number": 13
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267102",
+      "name": "Kurnia Alam",
+      "gender": "L",
+      "roll_number": 14
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267104",
+      "name": "Lamya Hanna Zaenudin",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267105",
+      "name": "Latifa Nur Lestari",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267109",
+      "name": "M. Nazib Nur Apri",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267114",
+      "name": "Maulidya Adinda Putri",
+      "gender": "P",
+      "roll_number": 18
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267115",
+      "name": "Maysa Tantry Anggraeni",
+      "gender": "P",
+      "roll_number": 19
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267116",
+      "name": "Melati Putri Septianti",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267119",
+      "name": "Muhamad Akbar",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267122",
+      "name": "Muhamad Fadil Maulana",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267123",
+      "name": "Muhamad Fadil Syaputra",
+      "gender": "L",
+      "roll_number": 23
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267124",
+      "name": "Muhamad Fajar Mulyana",
+      "gender": "L",
+      "roll_number": 24
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267128",
+      "name": "Muhamad Raihan",
+      "gender": "L",
+      "roll_number": 25
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267131",
+      "name": "Muhamad Rangga Afrian",
+      "gender": "L",
+      "roll_number": 26
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267133",
+      "name": "Muhamad Syakhrul Nur Rizki",
+      "gender": "L",
+      "roll_number": 27
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267134",
+      "name": "Muhamad Taufik Maulana",
+      "gender": "L",
+      "roll_number": 28
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267188",
+      "name": "Rani Putri Diansyah",
+      "gender": "P",
+      "roll_number": 29
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267189",
+      "name": "Rani Vanisa",
+      "gender": "P",
+      "roll_number": 30
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267202",
+      "name": "Rini Pebrianti",
+      "gender": "P",
+      "roll_number": 31
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267205",
+      "name": "Risti Febria Andani",
+      "gender": "P",
+      "roll_number": 32
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267217",
+      "name": "Salsabila Talita",
+      "gender": "P",
+      "roll_number": 33
+    },
+    {
+      "class_name": "8B",
+      "nis": "24257210",
+      "name": "Syahroni",
+      "gender": "L",
+      "roll_number": 34
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267234",
+      "name": "Talita Latifah",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267238",
+      "name": "Thiara Revani Putri",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267241",
+      "name": "Whildan Alfahrezi",
+      "gender": "L",
+      "roll_number": 37
+    },
+    {
+      "class_name": "8B",
+      "nis": "25267258",
+      "name": "Zidni Ahmad Muzaki",
+      "gender": "L",
+      "roll_number": 38
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267021",
+      "name": "Andra Moissani Manggala",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267023",
+      "name": "Aqila Tivani Desniada",
+      "gender": "P",
+      "roll_number": 2
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267024",
+      "name": "Arfha Syazwi Adzikri",
+      "gender": "L",
+      "roll_number": 3
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267026",
+      "name": "Ario Sasongko Herlambang J.",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267028",
+      "name": "Asjad Basith Hidayat",
+      "gender": "L",
+      "roll_number": 5
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267029",
+      "name": "Asti Defadillah",
+      "gender": "P",
+      "roll_number": 6
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267032",
+      "name": "Aulia Siti Salsabila",
+      "gender": "P",
+      "roll_number": 7
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267033",
+      "name": "Azka Aditya Restuwandi",
+      "gender": "L",
+      "roll_number": 8
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267035",
+      "name": "Azka Kamelo Putra",
+      "gender": "L",
+      "roll_number": 9
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267037",
+      "name": "Azkia Sapana Alkian",
+      "gender": "P",
+      "roll_number": 10
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267038",
+      "name": "Azni Suryani",
+      "gender": "P",
+      "roll_number": 11
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267039",
+      "name": "Azzam Ikmal Alfani",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267262",
+      "name": "Bima Ramdani",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267266",
+      "name": "Bisma Ragajati",
+      "gender": "L",
+      "roll_number": 14
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267040",
+      "name": "Cantika Dewi Flora Daulay",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267042",
+      "name": "Citra Dwi Lestari",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267043",
+      "name": "Citra Lestari",
+      "gender": "P",
+      "roll_number": 17
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267046",
+      "name": "Della Amelia",
+      "gender": "P",
+      "roll_number": 18
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267047",
+      "name": "Denis Aditia Putra",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267051",
+      "name": "Dilla Febrianti",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267052",
+      "name": "Dimas",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267053",
+      "name": "Dimas Dwicahya",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267079",
+      "name": "Gifty Nur Putri",
+      "gender": "P",
+      "roll_number": 23
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267085",
+      "name": "Indra Maulud",
+      "gender": "L",
+      "roll_number": 24
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267094",
+      "name": "Keanu Athariq Margadikara",
+      "gender": "L",
+      "roll_number": 25
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267098",
+      "name": "Khanza Pratiwi Sopian",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267099",
+      "name": "Khatami Maulida Sahira",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267103",
+      "name": "Laelasari",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267108",
+      "name": "M. Ihsan Zaqi",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267110",
+      "name": "M. Revi Dwi Putra",
+      "gender": "L",
+      "roll_number": 30
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267111",
+      "name": "Maddiejane Wisuzena",
+      "gender": "P",
+      "roll_number": 31
+    },
+    {
+      "class_name": "8C",
+      "nis": "26278005",
+      "name": "Muhammad Ali Kadafi",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "8C",
+      "nis": "26278004",
+      "name": "Muhammad Rayhan Al Fajri",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267207",
+      "name": "Rizky Arqhi Dwi Fawauzi",
+      "gender": "L",
+      "roll_number": 34
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267208",
+      "name": "Rizky Musyaari Rasyid",
+      "gender": "L",
+      "roll_number": 35
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267210",
+      "name": "Rubi Hartania Sari",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267230",
+      "name": "Sri Rohani",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "8C",
+      "nis": "25267231",
+      "name": "Syahra Oktaviani",
+      "gender": "P",
+      "roll_number": 38
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267011",
+      "name": "Akmal Maulana Hidayat",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267020",
+      "name": "Alya Zakia Khoerunnisa",
+      "gender": "P",
+      "roll_number": 2
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267055",
+      "name": "Dini Nurhaeni",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267056",
+      "name": "Elica Silviani",
+      "gender": "P",
+      "roll_number": 4
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267061",
+      "name": "Faisal Malik Ibrahim",
+      "gender": "L",
+      "roll_number": 5
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267063",
+      "name": "Fajar Raisan Sidiq",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267064",
+      "name": "Fajril Fakhir Haziz",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267066",
+      "name": "Fani Destyani Suherman",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267072",
+      "name": "Febri Nurhayati",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267074",
+      "name": "Firjiawan Rangga Arvian",
+      "gender": "L",
+      "roll_number": 10
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267076",
+      "name": "Firman Ramadhan",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267077",
+      "name": "Fitri Alisia",
+      "gender": "P",
+      "roll_number": 12
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267078",
+      "name": "Ghaisan Naufal Syakir",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267080",
+      "name": "Hafiza Khaira Lubna",
+      "gender": "P",
+      "roll_number": 14
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267081",
+      "name": "Herlian Berly Bartali",
+      "gender": "L",
+      "roll_number": 15
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267082",
+      "name": "Hilman Yahya",
+      "gender": "L",
+      "roll_number": 16
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267090",
+      "name": "Kaila Nur Afifah",
+      "gender": "P",
+      "roll_number": 17
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267112",
+      "name": "Maulana Nur Majid",
+      "gender": "L",
+      "roll_number": 18
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267121",
+      "name": "Muhamad Bepan Rizqiansyah",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267136",
+      "name": "Muhammad Alfin Nur Hakim",
+      "gender": "L",
+      "roll_number": 20
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267138",
+      "name": "Muhammad Alvian F.",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267140",
+      "name": "Muhammad Cikal",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267151",
+      "name": "Nafisha Raihana Cahayawanti",
+      "gender": "P",
+      "roll_number": 23
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267152",
+      "name": "Nafiza Zahra Ramadhani",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267162",
+      "name": "Nazwa Nurmita Aprilia",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267163",
+      "name": "Neng Indah Sari",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267203",
+      "name": "Risam Hidayatulloh",
+      "gender": "L",
+      "roll_number": 27
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267204",
+      "name": "Riski Mubarok",
+      "gender": "L",
+      "roll_number": 28
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267206",
+      "name": "Rizky Arqha Pratama Fawauzi",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267211",
+      "name": "Ruhyadi Ferdiansyah",
+      "gender": "L",
+      "roll_number": 30
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267212",
+      "name": "Sabrina Oktaviana",
+      "gender": "P",
+      "roll_number": 31
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267213",
+      "name": "Sahril Ishak",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267214",
+      "name": "Saka Hermawan",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267218",
+      "name": "Salwa Agustin",
+      "gender": "P",
+      "roll_number": 34
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267247",
+      "name": "Yasira Kirana Putri",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267251",
+      "name": "Zahra Anjani",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267253",
+      "name": "Zahwa Adellia Ayunda",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "8D",
+      "nis": "25267260",
+      "name": "Zulaikha Resna Kamila",
+      "gender": "P",
+      "roll_number": 38
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267003",
+      "name": "Ade Febry Ahmad Rizky",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267004",
+      "name": "Adittya Bima",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267057",
+      "name": "Elvando Agustino",
+      "gender": "L",
+      "roll_number": 3
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267060",
+      "name": "Fadlan Ramdhani Pratama",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267118",
+      "name": "Moch Hadi Anugrah",
+      "gender": "L",
+      "roll_number": 5
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267132",
+      "name": "Muhamad Rizal Pratama",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267143",
+      "name": "Muhammad Oby Mulyana",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267153",
+      "name": "Nagia Nurul Mujahidah",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267154",
+      "name": "Nailla Ramadhani Putri",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267155",
+      "name": "Najwa Asyila Annasa",
+      "gender": "P",
+      "roll_number": 10
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267157",
+      "name": "Natasyanur Oktaviani",
+      "gender": "P",
+      "roll_number": 11
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267159",
+      "name": "Naura Dwi Azahrah",
+      "gender": "P",
+      "roll_number": 12
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267160",
+      "name": "Naura Felisha Lestari",
+      "gender": "P",
+      "roll_number": 13
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267161",
+      "name": "Nazla Aulia Rahma",
+      "gender": "P",
+      "roll_number": 14
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267167",
+      "name": "Nun Azhimi Zahra Amira",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267168",
+      "name": "Nur Fadillah",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267177",
+      "name": "Raffa Ardian Mahardika",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267178",
+      "name": "Raffa Azaki Pratadinata",
+      "gender": "L",
+      "roll_number": 18
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267182",
+      "name": "Rahman Maulana",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267194",
+      "name": "Reski Ramadani",
+      "gender": "L",
+      "roll_number": 20
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267197",
+      "name": "Rifal Aprilliansyah",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267219",
+      "name": "Salwa Nafizhah Rachman",
+      "gender": "P",
+      "roll_number": 22
+    },
+    {
+      "class_name": "8E",
+      "nis": "24257193",
+      "name": "San-San Gibran Oktapian",
+      "gender": "L",
+      "roll_number": 23
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267224",
+      "name": "Satria Bayu Prastya",
+      "gender": "L",
+      "roll_number": 24
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267228",
+      "name": "Silvia Aprilia",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267232",
+      "name": "Syifa Nur Aqila",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267235",
+      "name": "Talitha Dhinar Utami",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267236",
+      "name": "Tania Afrianur Salsabila",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267240",
+      "name": "Vriska Desvitalianda",
+      "gender": "P",
+      "roll_number": 29
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267243",
+      "name": "Wildan Sanny Hardiansyah",
+      "gender": "L",
+      "roll_number": 30
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267244",
+      "name": "Willy Putra Irawan",
+      "gender": "L",
+      "roll_number": 31
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267252",
+      "name": "Zahra Khoerilaini",
+      "gender": "P",
+      "roll_number": 32
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267255",
+      "name": "Zaky Muhamad Koswara",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267256",
+      "name": "Zaqila Mushowwir Darmawan",
+      "gender": "P",
+      "roll_number": 34
+    },
+    {
+      "class_name": "8E",
+      "nis": "25267257",
+      "name": "Zidan Rizky Wijaya",
+      "gender": "L",
+      "roll_number": 35
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267001",
+      "name": "A Rafa Nur Hidayat",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267002",
+      "name": "Abdan Syakuron",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267005",
+      "name": "Aghni Nur Deswanty",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267006",
+      "name": "Agung Taufik Ryana",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267010",
+      "name": "Aiyra Nur Aprilla",
+      "gender": "P",
+      "roll_number": 5
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267013",
+      "name": "Aldo Rusmana",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267014",
+      "name": "Alfarizqi Dwi Mardika",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267015",
+      "name": "Alia",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267018",
+      "name": "Al-Khanzza Ellya Khoerunisa",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267071",
+      "name": "Fazri Juhana",
+      "gender": "L",
+      "roll_number": 10
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267083",
+      "name": "Ibrahim Nur Afdhal Suryana",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267084",
+      "name": "Ilham Fauzul Akbar",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267086",
+      "name": "Irfan Fauji Alias",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267087",
+      "name": "Isni Nur Halifah",
+      "gender": "P",
+      "roll_number": 14
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267088",
+      "name": "Jani Anggraeni",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267089",
+      "name": "Juanita Maharani",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267091",
+      "name": "Kainan Arsya Jevanino",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267093",
+      "name": "Kania Sri Wahyuni",
+      "gender": "P",
+      "roll_number": 18
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267113",
+      "name": "Maulana Rizky Fadillah",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267117",
+      "name": "Melia Cindy Kirana",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267125",
+      "name": "Muhamad Farhan Khoirul U.",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267129",
+      "name": "Muhamad Rajib Al Haqi",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267130",
+      "name": "Muhamad Ramdan",
+      "gender": "L",
+      "roll_number": 23
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267191",
+      "name": "Regina Rahmawati",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267193",
+      "name": "Rendi Anugrah",
+      "gender": "L",
+      "roll_number": 25
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267200",
+      "name": "Rindi Nur Apriliyanti",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267209",
+      "name": "Rizqi Aldrian Permana",
+      "gender": "L",
+      "roll_number": 27
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267216",
+      "name": "Salsa Billa",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267220",
+      "name": "Samba Ayodya Putra",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267221",
+      "name": "Santi Nuraisyah",
+      "gender": "P",
+      "roll_number": 30
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267222",
+      "name": "Saqila Nur Azizah",
+      "gender": "P",
+      "roll_number": 31
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267223",
+      "name": "Satria Afriansyah",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267227",
+      "name": "Shaskia Amelia Putri",
+      "gender": "P",
+      "roll_number": 33
+    },
+    {
+      "class_name": "8F",
+      "nis": "26278003",
+      "name": "Siti Andini",
+      "gender": "P",
+      "roll_number": 34
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267233",
+      "name": "Syifa Nurhayati",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267237",
+      "name": "Taresya Mahesya Dewi",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "8F",
+      "nis": "25267239",
+      "name": "Virlla Az Heira Hasan",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267008",
+      "name": "Ai Suminar",
+      "gender": "P",
+      "roll_number": 1
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267009",
+      "name": "Aisyah Nur Husna",
+      "gender": "P",
+      "roll_number": 2
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267044",
+      "name": "Dainishi Cantik Nawasyah",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267067",
+      "name": "Farel Septyana Pratama",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267070",
+      "name": "Fauzaan Putra Pratama",
+      "gender": "L",
+      "roll_number": 5
+    },
+    {
+      "class_name": "8G",
+      "nis": "26278001",
+      "name": "Haikal Rezki Januar Pratama",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267092",
+      "name": "Kalista Azzahra Putri Vially",
+      "gender": "P",
+      "roll_number": 7
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267096",
+      "name": "Kenisa Yaumi Fitri",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267097",
+      "name": "Kenzhi Ryusan Al-Rahman",
+      "gender": "L",
+      "roll_number": 9
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267100",
+      "name": "Khayla Raya As Syfa",
+      "gender": "P",
+      "roll_number": 10
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267106",
+      "name": "Luki Firmansah",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267107",
+      "name": "M. Fadil Pratama",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267126",
+      "name": "Muhamad Iqbal Anugrah",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267127",
+      "name": "Muhamad Nijam",
+      "gender": "L",
+      "roll_number": 14
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267150",
+      "name": "Nadzaria Yumnaa Yusriyyah",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267179",
+      "name": "Raffael Safutra Mulyadi",
+      "gender": "L",
+      "roll_number": 16
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267180",
+      "name": "Rafif Ali Mukti",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267181",
+      "name": "Rahayu",
+      "gender": "P",
+      "roll_number": 18
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267183",
+      "name": "Raihan Yanuar Hendrawan",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267184",
+      "name": "Raisya Nadhifah Najmah",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267261",
+      "name": "Raisya Nadira",
+      "gender": "P",
+      "roll_number": 21
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267185",
+      "name": "Raisya Nur Azizah",
+      "gender": "P",
+      "roll_number": 22
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267186",
+      "name": "Raka Al Khoeri Pratama",
+      "gender": "L",
+      "roll_number": 23
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267187",
+      "name": "Rangga Herdiansyah",
+      "gender": "L",
+      "roll_number": 24
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267190",
+      "name": "Regina",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267192",
+      "name": "Renatha Ocktaviansyah",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267196",
+      "name": "Ridzal Maulana Ibrahim",
+      "gender": "L",
+      "roll_number": 27
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267199",
+      "name": "Rina Nurafriani",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267201",
+      "name": "Rindi Septiani",
+      "gender": "P",
+      "roll_number": 29
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267215",
+      "name": "Salma Syabilla",
+      "gender": "P",
+      "roll_number": 30
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267225",
+      "name": "Setyo Dwi Sentanu",
+      "gender": "L",
+      "roll_number": 31
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267226",
+      "name": "Shakila Batrisya Attahira",
+      "gender": "P",
+      "roll_number": 32
+    },
+    {
+      "class_name": "8G",
+      "nis": "26278002",
+      "name": "Wildan Budhi Utama",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267242",
+      "name": "Wildan Rasyid",
+      "gender": "L",
+      "roll_number": 34
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267245",
+      "name": "Wilman Afsha Arya Wiguna",
+      "gender": "L",
+      "roll_number": 35
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267246",
+      "name": "Windi Oktavia",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267249",
+      "name": "Yudha Tirta Kusuma",
+      "gender": "L",
+      "roll_number": 37
+    },
+    {
+      "class_name": "8G",
+      "nis": "25267259",
+      "name": "Ziyan Fadhil Alfarisqy",
+      "gender": "L",
+      "roll_number": 38
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257004",
+      "name": "Adinda Sofa Putri Pamungkas",
+      "gender": "P",
+      "roll_number": 1
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257005",
+      "name": "Adji Syarifudin",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257016",
+      "name": "Ameliya Rahman",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257020",
+      "name": "Arkhan Fadhillah Komara",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257026",
+      "name": "Ayundya Khairunnissa Utami",
+      "gender": "P",
+      "roll_number": 5
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257028",
+      "name": "Azkara Nayla Syariifah",
+      "gender": "P",
+      "roll_number": 6
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257029",
+      "name": "Bagus Ramdhani",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257036",
+      "name": "Denis Dwi Adriansyah",
+      "gender": "L",
+      "roll_number": 8
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257037",
+      "name": "Devan Mochamad Rezky",
+      "gender": "L",
+      "roll_number": 9
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257039",
+      "name": "Devina Nabila Putri",
+      "gender": "P",
+      "roll_number": 10
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257040",
+      "name": "Dewi Widi Nurayni",
+      "gender": "P",
+      "roll_number": 11
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257041",
+      "name": "Dhina Fitriyya",
+      "gender": "P",
+      "roll_number": 12
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257042",
+      "name": "Dival Danesta",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257044",
+      "name": "Elvina Maulida",
+      "gender": "P",
+      "roll_number": 14
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257045",
+      "name": "Erina Putri Cahyana",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257047",
+      "name": "Erlyta Meidina Syafa",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257048",
+      "name": "Fachri Diya Aldin Ramadhan",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257049",
+      "name": "Fadhil Fadhilah",
+      "gender": "L",
+      "roll_number": 18
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257050",
+      "name": "Fahri Ervan Fauzi",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257051",
+      "name": "Fahri Prasetyo",
+      "gender": "L",
+      "roll_number": 20
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257052",
+      "name": "Fahri Raihan Ramdhan",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257068",
+      "name": "Hasna Azalia Al Hauro",
+      "gender": "P",
+      "roll_number": 22
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257078",
+      "name": "Kania Pratiwi",
+      "gender": "P",
+      "roll_number": 23
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257079",
+      "name": "Kayla Natasya Destiani",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257081",
+      "name": "Kazian Anasta Putri",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257238",
+      "name": "Khanza Nadira",
+      "gender": "P",
+      "roll_number": 26
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257085",
+      "name": "Latifa Angraeni",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257089",
+      "name": "Luky Fikri Nauval",
+      "gender": "L",
+      "roll_number": 28
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257091",
+      "name": "M. Fhadlan Rizki Maulana",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257099",
+      "name": "Moch Adrian Latif",
+      "gender": "L",
+      "roll_number": 30
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257112",
+      "name": "Muhammad Abizard Diasmika",
+      "gender": "L",
+      "roll_number": 31
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257114",
+      "name": "Muhammad Fhadlan Maulana",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257115",
+      "name": "Muhammad Zaqi Aditia",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257151",
+      "name": "Rahma Ramdhani",
+      "gender": "L",
+      "roll_number": 34
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257159",
+      "name": "Rehan Oktavian",
+      "gender": "L",
+      "roll_number": 35
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257160",
+      "name": "Renata Agrenita",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257162",
+      "name": "Repan Mohamad Ilham",
+      "gender": "L",
+      "roll_number": 37
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257165",
+      "name": "Reva Vitria Ramadhan",
+      "gender": "P",
+      "roll_number": 38
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257172",
+      "name": "Rifaira Maulida Hermawan",
+      "gender": "P",
+      "roll_number": 39
+    },
+    {
+      "class_name": "9A",
+      "nis": "24257199",
+      "name": "Shindy Maesha Futri",
+      "gender": "P",
+      "roll_number": 40
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257002",
+      "name": "Ade Rizky Maulana",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257003",
+      "name": "Adelia Yuni Triani",
+      "gender": "P",
+      "roll_number": 2
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257015",
+      "name": "Amelia Saputri",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257018",
+      "name": "Anisa Nurjanah",
+      "gender": "P",
+      "roll_number": 4
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257019",
+      "name": "Annisa Ramadhani",
+      "gender": "P",
+      "roll_number": 5
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257025",
+      "name": "Ayudia Isha Pramesti",
+      "gender": "P",
+      "roll_number": 6
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257027",
+      "name": "Azka Naufal Hermawan",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257030",
+      "name": "Bayu Anggara",
+      "gender": "L",
+      "roll_number": 8
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257032",
+      "name": "Bilal Hanafi Najmudin",
+      "gender": "L",
+      "roll_number": 9
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257233",
+      "name": "Carice Amalia",
+      "gender": "P",
+      "roll_number": 10
+    },
+    {
+      "class_name": "9B",
+      "nis": "25268003",
+      "name": "Cep Wijaya Kusumah",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257034",
+      "name": "Davi Akbar Rasid",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "9B",
+      "nis": "23245037",
+      "name": "Dhea Gustian",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257043",
+      "name": "Elis Sofyan Nur Fitri",
+      "gender": "P",
+      "roll_number": 14
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257059",
+      "name": "Firja Karima Dewi",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257060",
+      "name": "Firzarra Setia Putri",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "9B",
+      "nis": "25268001",
+      "name": "Frischa Anandya Futri",
+      "gender": "P",
+      "roll_number": 17
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257069",
+      "name": "Herna Khoerunnisa",
+      "gender": "P",
+      "roll_number": 18
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257070",
+      "name": "Husna Alvi Latifah",
+      "gender": "P",
+      "roll_number": 19
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257071",
+      "name": "Ihsan Abdillah Kamil",
+      "gender": "L",
+      "roll_number": 20
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257086",
+      "name": "Laura Larasati",
+      "gender": "P",
+      "roll_number": 21
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257088",
+      "name": "Linda Megaliana",
+      "gender": "P",
+      "roll_number": 22
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257093",
+      "name": "Maury Deeva Zevanna",
+      "gender": "P",
+      "roll_number": 23
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257097",
+      "name": "Melati Ayunda F. Sari",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257111",
+      "name": "Muhamad Qhais Erwanto",
+      "gender": "L",
+      "roll_number": 25
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257164",
+      "name": "Restu Karuniawan",
+      "gender": "L",
+      "roll_number": 26
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257166",
+      "name": "Reval Pradira",
+      "gender": "L",
+      "roll_number": 27
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257168",
+      "name": "Revan Rizki Aditya",
+      "gender": "L",
+      "roll_number": 28
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257169",
+      "name": "Reyhan Fadillah",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257171",
+      "name": "Rezki Aditia",
+      "gender": "L",
+      "roll_number": 30
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257173",
+      "name": "Rifdah Anisa Nurrohmah",
+      "gender": "P",
+      "roll_number": 31
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257176",
+      "name": "Risan Barokah",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257181",
+      "name": "Rivan Alviansyah",
+      "gender": "L",
+      "roll_number": 33
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257195",
+      "name": "Septian Nirwana",
+      "gender": "L",
+      "roll_number": 34
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257219",
+      "name": "Vega Aulia Rahmadani",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257226",
+      "name": "Yugha Novaldy",
+      "gender": "L",
+      "roll_number": 36
+    },
+    {
+      "class_name": "9B",
+      "nis": "24257231",
+      "name": "Zulfatul Ulumiyyah",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257001",
+      "name": "Abdulah",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257012",
+      "name": "Alikha Nur Ayundha S.",
+      "gender": "P",
+      "roll_number": 2
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257014",
+      "name": "Alzahra Keyla Syawalia",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257236",
+      "name": "Dava Julviansyah",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257057",
+      "name": "Fazril Abdilla",
+      "gender": "L",
+      "roll_number": 5
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257067",
+      "name": "Handika Pratama",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257082",
+      "name": "Keysha Aulia Nur Febriani",
+      "gender": "P",
+      "roll_number": 7
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257083",
+      "name": "Khandita Ramadani",
+      "gender": "P",
+      "roll_number": 8
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257084",
+      "name": "Khanza Ainaya Fathiaturahma",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257087",
+      "name": "Levina Aulula Mahardika",
+      "gender": "P",
+      "roll_number": 10
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257103",
+      "name": "Mochamad Denny Djunaedi",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257106",
+      "name": "Muhamad Al Hafidz",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257107",
+      "name": "Muhamad Arfan Rizqulloh",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257113",
+      "name": "Muhammad Fadhil Nurul A.",
+      "gender": "L",
+      "roll_number": 14
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257237",
+      "name": "Muhammad Ikhsan Hakim I.",
+      "gender": "L",
+      "roll_number": 15
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257132",
+      "name": "Nisa Raesita",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257143",
+      "name": "Putri Lestari",
+      "gender": "P",
+      "roll_number": 17
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257150",
+      "name": "Rahadian Putra Andriana",
+      "gender": "L",
+      "roll_number": 18
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257157",
+      "name": "Rayhana Akbar",
+      "gender": "L",
+      "roll_number": 19
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257177",
+      "name": "Riski Janwar Putra",
+      "gender": "L",
+      "roll_number": 20
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257178",
+      "name": "Risma Dwi Arianti",
+      "gender": "P",
+      "roll_number": 21
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257180",
+      "name": "Rivaldi Septiyansyah",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257183",
+      "name": "Rizky Dermawan",
+      "gender": "L",
+      "roll_number": 23
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257184",
+      "name": "Rizky Maulana",
+      "gender": "L",
+      "roll_number": 24
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257186",
+      "name": "Sabrina Zulfa Nurrahma",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257187",
+      "name": "Sakti Putra Pratama",
+      "gender": "L",
+      "roll_number": 26
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257188",
+      "name": "Salma Insanul Fitri",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257204",
+      "name": "Sindi Nayla Firmansyah",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257205",
+      "name": "Siti Aisyah",
+      "gender": "P",
+      "roll_number": 29
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257206",
+      "name": "Siti Meisa",
+      "gender": "P",
+      "roll_number": 30
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257208",
+      "name": "Suwanda Anugerah",
+      "gender": "L",
+      "roll_number": 31
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257209",
+      "name": "Syafa Nurhaliza",
+      "gender": "P",
+      "roll_number": 32
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257211",
+      "name": "Syakira Azelia Mutaqin",
+      "gender": "P",
+      "roll_number": 33
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257213",
+      "name": "Syauqi Qostalani",
+      "gender": "L",
+      "roll_number": 34
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257214",
+      "name": "Tifani Shaloum",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257217",
+      "name": "Tyan Hanita S",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "9C",
+      "nis": "24257230",
+      "name": "Zilan Aprillianti",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257007",
+      "name": "Agus Abdurrohman",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257008",
+      "name": "Ahmad Fauzan",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257010",
+      "name": "Al-Farizi Putra",
+      "gender": "L",
+      "roll_number": 3
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257013",
+      "name": "Alwan Hisyam Ali",
+      "gender": "L",
+      "roll_number": 4
+    },
+    {
+      "class_name": "9D",
+      "nis": "26279001",
+      "name": "Alyya Intan Kusuma",
+      "gender": "P",
+      "roll_number": 5
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257024",
+      "name": "Atsari Erdin Qasthalani",
+      "gender": "P",
+      "roll_number": 6
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257031",
+      "name": "Berlin Samudra Revan",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257055",
+      "name": "Farish Fajri Ramadhan",
+      "gender": "L",
+      "roll_number": 8
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257065",
+      "name": "Giska Putri Elfariani",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257092",
+      "name": "Mahesa Mulyani",
+      "gender": "P",
+      "roll_number": 10
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257100",
+      "name": "Moch Andra Arya Koswara",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257101",
+      "name": "Moch. Sahrul Latiep",
+      "gender": "L",
+      "roll_number": 12
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257102",
+      "name": "Moch. Selva Rhamdany",
+      "gender": "L",
+      "roll_number": 13
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257104",
+      "name": "Mochamad Yusup Rm",
+      "gender": "L",
+      "roll_number": 14
+    },
+    {
+      "class_name": "9D",
+      "nis": "23245086",
+      "name": "Muhamad Al Farizi",
+      "gender": "L",
+      "roll_number": 15
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257109",
+      "name": "Muhamad Fadhil Nurasyikin",
+      "gender": "L",
+      "roll_number": 16
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257110",
+      "name": "Muhamad Putra",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257116",
+      "name": "Mutia Apriliani",
+      "gender": "P",
+      "roll_number": 18
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257133",
+      "name": "Nisfulail Lintang Trinur Azizah",
+      "gender": "P",
+      "roll_number": 19
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257134",
+      "name": "Niyar Wafa Khoirunnisa",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257137",
+      "name": "Noval Agung Saputra",
+      "gender": "L",
+      "roll_number": 21
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257138",
+      "name": "Nuri Nur Septiani",
+      "gender": "P",
+      "roll_number": 22
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257144",
+      "name": "Putri Nur Elizha",
+      "gender": "P",
+      "roll_number": 23
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257145",
+      "name": "Puty Dewi Andini",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257148",
+      "name": "Rafka Abimayu Mardiansyah",
+      "gender": "L",
+      "roll_number": 25
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257149",
+      "name": "Rafqi Bima Satriawanda",
+      "gender": "L",
+      "roll_number": 26
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257154",
+      "name": "Raisa Wakhdah Sidiqah",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257156",
+      "name": "Ratna Wahdah Izzatul M.",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257163",
+      "name": "Reriza Azhari Putri",
+      "gender": "P",
+      "roll_number": 29
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257174",
+      "name": "Rika Nurfitriyani",
+      "gender": "P",
+      "roll_number": 30
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257179",
+      "name": "Riswan Kurniawan",
+      "gender": "L",
+      "roll_number": 31
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257182",
+      "name": "Rizki Maulana",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257189",
+      "name": "Salma Rifanil Basri",
+      "gender": "P",
+      "roll_number": 33
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257190",
+      "name": "Salwa Ainur Rohmah",
+      "gender": "P",
+      "roll_number": 34
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257197",
+      "name": "Shelly Diana Putri",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257207",
+      "name": "Sufi Dzikri Auliya",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257212",
+      "name": "Syalkia Juliayanti",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257220",
+      "name": "Vioren Ferdindasyah",
+      "gender": "P",
+      "roll_number": 38
+    },
+    {
+      "class_name": "9D",
+      "nis": "24257228",
+      "name": "Zalfa Nadhir Ramadhani G. P.",
+      "gender": "P",
+      "roll_number": 39
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257021",
+      "name": "Arsya Ramadhan Setiana",
+      "gender": "L",
+      "roll_number": 1
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257022",
+      "name": "Arya Yudhistira Sulistyo",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257023",
+      "name": "Asti Oktaviani Putri",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257033",
+      "name": "Cindy Chantika Ruspendy",
+      "gender": "P",
+      "roll_number": 4
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257066",
+      "name": "Gustina Rahmadhani",
+      "gender": "P",
+      "roll_number": 5
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257072",
+      "name": "Indah Fitria",
+      "gender": "P",
+      "roll_number": 6
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257073",
+      "name": "Indra Gilang Permana",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257074",
+      "name": "Ismail Waliansyah",
+      "gender": "L",
+      "roll_number": 8
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257075",
+      "name": "Izzatun Nisa Qur'ani",
+      "gender": "P",
+      "roll_number": 9
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257076",
+      "name": "Januar Maulana Arfansyah",
+      "gender": "L",
+      "roll_number": 10
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257234",
+      "name": "Jihan Zahirah",
+      "gender": "P",
+      "roll_number": 11
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257077",
+      "name": "Kanaya Oktaria Putri",
+      "gender": "P",
+      "roll_number": 12
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257080",
+      "name": "Kayla Putri Az-Zahra",
+      "gender": "P",
+      "roll_number": 13
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257117",
+      "name": "Nabila Putri Pricillia",
+      "gender": "P",
+      "roll_number": 14
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257118",
+      "name": "Nadya Septilia Darmawan",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257119",
+      "name": "Najwa Khoirunisa",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257122",
+      "name": "Nasya Azvika Afandi",
+      "gender": "P",
+      "roll_number": 17
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257124",
+      "name": "Naufal Maulana Rafi",
+      "gender": "L",
+      "roll_number": 18
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257128",
+      "name": "Nazwa Nur Padilah",
+      "gender": "P",
+      "roll_number": 19
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257129",
+      "name": "Nenden Anggraeni",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257131",
+      "name": "Nindi Alifa Putri",
+      "gender": "P",
+      "roll_number": 21
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257135",
+      "name": "Nizam Rizki",
+      "gender": "L",
+      "roll_number": 22
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257140",
+      "name": "Olivia Andara Sakhi",
+      "gender": "P",
+      "roll_number": 23
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257142",
+      "name": "Putri Amelia Azari",
+      "gender": "P",
+      "roll_number": 24
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257146",
+      "name": "Qaysan Nur Rayyan",
+      "gender": "L",
+      "roll_number": 25
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257147",
+      "name": "Raditya Alvian",
+      "gender": "L",
+      "roll_number": 26
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257158",
+      "name": "Regiya Susimu",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257191",
+      "name": "Sandi Futra",
+      "gender": "L",
+      "roll_number": 28
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257192",
+      "name": "Sani Sunantara",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257196",
+      "name": "Septiansyah Muhammad Nur I",
+      "gender": "L",
+      "roll_number": 30
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257198",
+      "name": "Shelly Suliastini",
+      "gender": "P",
+      "roll_number": 31
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257200",
+      "name": "Sigit Mukti Utomo",
+      "gender": "L",
+      "roll_number": 32
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257215",
+      "name": "Tiwi Apriliani",
+      "gender": "P",
+      "roll_number": 33
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257221",
+      "name": "Wahyu Adriansyah",
+      "gender": "L",
+      "roll_number": 34
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257224",
+      "name": "Wildan Pratama",
+      "gender": "L",
+      "roll_number": 35
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257227",
+      "name": "Yusyfa Widianti Wijaya",
+      "gender": "P",
+      "roll_number": 36
+    },
+    {
+      "class_name": "9E",
+      "nis": "24257229",
+      "name": "Zefanya Vanessa Pasaribu",
+      "gender": "P",
+      "roll_number": 37
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257006",
+      "name": "Adzkiya Nur Fitriyani",
+      "gender": "P",
+      "roll_number": 1
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257011",
+      "name": "Alif Nazril Bintang",
+      "gender": "L",
+      "roll_number": 2
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257017",
+      "name": "Anisa Maelani",
+      "gender": "P",
+      "roll_number": 3
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257038",
+      "name": "Devina Damayanti",
+      "gender": "P",
+      "roll_number": 4
+    },
+    {
+      "class_name": "9F",
+      "nis": "26279002",
+      "name": "Dimas Yanuar",
+      "gender": "L",
+      "roll_number": 5
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257046",
+      "name": "Erlan Mulyana",
+      "gender": "L",
+      "roll_number": 6
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257053",
+      "name": "Faikal Axsel Mulyana",
+      "gender": "L",
+      "roll_number": 7
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257054",
+      "name": "Fajar Maulana Sidik",
+      "gender": "L",
+      "roll_number": 8
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257056",
+      "name": "Faundra Putra Hamdani",
+      "gender": "L",
+      "roll_number": 9
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257058",
+      "name": "Fika Aulia Nurihlas",
+      "gender": "P",
+      "roll_number": 10
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257061",
+      "name": "Gian Alldyt Saputra",
+      "gender": "L",
+      "roll_number": 11
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257064",
+      "name": "Gina Sri Gunarti",
+      "gender": "P",
+      "roll_number": 12
+    },
+    {
+      "class_name": "9F",
+      "nis": "25268004",
+      "name": "Glenda Putri Hadiansyah",
+      "gender": "P",
+      "roll_number": 13
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257090",
+      "name": "M Ikhsan Nur Kamil",
+      "gender": "L",
+      "roll_number": 14
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257095",
+      "name": "Melani Rianti Dewi",
+      "gender": "P",
+      "roll_number": 15
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257098",
+      "name": "Milanda Dewi Putri",
+      "gender": "P",
+      "roll_number": 16
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257120",
+      "name": "Nanda Sugiatna",
+      "gender": "L",
+      "roll_number": 17
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257121",
+      "name": "Nasya Anindya Fazila",
+      "gender": "P",
+      "roll_number": 18
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257123",
+      "name": "Nasya Deswianty",
+      "gender": "P",
+      "roll_number": 19
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257125",
+      "name": "Naura Shallomitha Eka A.",
+      "gender": "P",
+      "roll_number": 20
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257126",
+      "name": "Nayla Wulan Dewi",
+      "gender": "P",
+      "roll_number": 21
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257127",
+      "name": "Nazwa Azzahra Putri",
+      "gender": "P",
+      "roll_number": 22
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257130",
+      "name": "Neysha Amelia Herdiana",
+      "gender": "P",
+      "roll_number": 23
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257136",
+      "name": "Noval Aditya Syaputra",
+      "gender": "L",
+      "roll_number": 24
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257139",
+      "name": "Nurul Insani",
+      "gender": "P",
+      "roll_number": 25
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257152",
+      "name": "Rahmat Permana",
+      "gender": "L",
+      "roll_number": 26
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257155",
+      "name": "Raisya Raihana",
+      "gender": "P",
+      "roll_number": 27
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257161",
+      "name": "Renita Meira",
+      "gender": "P",
+      "roll_number": 28
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257170",
+      "name": "Reyhan Rizki Maulana",
+      "gender": "L",
+      "roll_number": 29
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257201",
+      "name": "Sigit Rizkar Abqory",
+      "gender": "L",
+      "roll_number": 30
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257202",
+      "name": "Silfi Febriani",
+      "gender": "P",
+      "roll_number": 31
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257203",
+      "name": "Silvia Nurul Halipa",
+      "gender": "P",
+      "roll_number": 32
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257216",
+      "name": "Trisna Latifah Nurfadilah",
+      "gender": "P",
+      "roll_number": 33
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257218",
+      "name": "Ubaidillah At Thahir",
+      "gender": "L",
+      "roll_number": 34
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257222",
+      "name": "Wawa Wulan Sari",
+      "gender": "P",
+      "roll_number": 35
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257223",
+      "name": "Wendi Aditya",
+      "gender": "L",
+      "roll_number": 36
+    },
+    {
+      "class_name": "9F",
+      "nis": "24257232",
+      "name": "Zyalfa Sabilla Putriana",
+      "gender": "P",
+      "roll_number": 37
+    }
+  ]
+}

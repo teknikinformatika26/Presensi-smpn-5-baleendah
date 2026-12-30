@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}Akun Pengguna | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block content %}
+<section class="dashboard-card account-management">
+  {% set admin_tab_group = "teachers" %}
+  {% include "_admin_subnav.html" %}
+  <form method="get" class="feature-filters mb-3">
+    <label class="visually-hidden" for="account-search">Cari akun</label>
+    <input class="form-control" id="account-search" name="q" value="{{ search }}" placeholder="Cari nama atau username">
+    <button class="btn btn-emerald" type="submit">Cari</button>
+  </form>
+  <div class="table-responsive">
+    <table class="table align-middle account-table">
+      <thead><tr><th scope="col">Nama</th><th scope="col">Peran</th><th scope="col">Status</th><th scope="col">Reset akses</th></tr></thead>
+      <tbody>
+      {% for account in accounts %}
+        {% set role_codes = account.roles | map('upper') | list %}
+        <tr>
+          <td data-label="Nama">{{ account.name }}</td>
+          <td data-label="Peran">
+            <div class="account-role-chips">
+              {% if 'ADMIN' in role_codes %}
+                <span class="account-role-chip is-admin">Admin</span>
+              {% elif 'WALI_KELAS' in role_codes %}
+                <span class="account-role-chip">Wali Kelas</span>
+              {% elif 'GURU' in role_codes %}
+                <span class="account-role-chip">Guru</span>
+              {% else %}
+                <span class="account-role-chip">Belum ada peran</span>
+              {% endif %}
+            </div>
+          </td>
+          <td data-label="Status">
+            <span class="account-status-chip{% if not account.is_active %} is-inactive{% endif %}">
+              {{ "Aktif" if account.is_active else "Nonaktif" }}
+            </span>
+          </td>
+          <td data-label="Reset akses">
+            <form method="post" action="{{ url_for('auth.admin_update_account', account_id=account.id) }}" class="account-update-form">
+              {{ form.csrf_token }}
+              <label class="me-2" for="status-{{ loop.index }}">Status</label>
+              <select class="form-select form-select-sm d-inline-block w-auto" id="status-{{ loop.index }}" name="is_active"
+                data-was-active="{{ '1' if account.is_active else '0' }}"
+                onchange="if(this.value === '0' && this.dataset.wasActive === '1' && !window.confirm('Nonaktifkan akun guru ini? Guru tidak lagi tampil di Data Guru. Riwayat dan presensi tetap tersimpan.')) this.value = '1';">
+                <option value="1" {{ 'selected' if account.is_active else '' }}>Aktif</option>
+                <option value="0" {{ '' if account.is_active else 'selected' }}>Nonaktif</option>
+              </select>
+              <div class="account-role-options">
+              {% for role in ['GURU','WALI_KELAS','ADMIN'] %}
+              <label class="account-role-option">
+                <input type="checkbox" name="roles" value="{{ role }}" {{ 'checked' if role in role_codes else '' }}>
+                {{ role }}
+              </label>
+              {% endfor %}
+              </div>
+              {% if account.class_restrictions_enabled %}
+              <input type="hidden" name="manage_authorized_classes" value="1">
+              <fieldset class="authorized-class-fieldset">
+                <legend class="small fw-bold">Kelas yang diizinkan</legend>
+                <div class="authorized-class-grid">
+                {% for school_class in classes %}
+                <label class="authorized-class-option">
+                  <input type="checkbox" name="authorized_class_ids" value="{{ school_class._id }}"
+                    {{ 'checked' if school_class._id|string in account.authorized_class_ids else '' }}>
+                  {{ school_class.name }}
+                </label>
+                {% endfor %}
+                </div>
+              </fieldset>
+              {% endif %}
+              <button class="btn btn-sm btn-outline-primary d-block mt-2" type="submit"> Simpan role/status</button>
+            </form>
+            <form method="post" action="{{ url_for('auth.admin_reset_password') }}" class="reset-form">
+              {{ form.csrf_token }}
+              <input type="hidden" name="target_user_id" value="{{ account.id }}">
+              <label class="visually-hidden" for="admin-password-{{ loop.index }}">Kata sandi admin</label>
+              <input id="admin-password-{{ loop.index }}" class="form-control form-control-sm mb-2" type="password" name="current_password" required autocomplete="current-password" placeholder="Kata sandi admin">
+              <label class="visually-hidden" for="identity-verification-{{ loop.index }}">NIP/NUPTK atau kata sandi awal guru</label>
+              <input id="identity-verification-{{ loop.index }}" class="form-control form-control-sm mb-2" type="password" name="identity_verification" required maxlength="256" autocomplete="off" placeholder="NIP/NUPTK atau kata sandi awal guru">
+              <label class="visually-hidden" for="new-password-{{ loop.index }}">Kata sandi baru</label>
+              <input id="new-password-{{ loop.index }}" class="form-control form-control-sm mb-2" type="password" name="new_password" required minlength="12" maxlength="256" autocomplete="new-password" placeholder="Kata sandi baru (min. 12 karakter)">
+              <label class="visually-hidden" for="confirm-password-{{ loop.index }}">Ulangi kata sandi baru</label>
+              <input id="confirm-password-{{ loop.index }}" class="form-control form-control-sm mb-2" type="password" name="confirm_password" required minlength="12" maxlength="256" autocomplete="new-password" placeholder="Ulangi kata sandi baru">
+              <button class="btn btn-sm btn-outline-danger" type="submit"> Perbarui kata sandi</button>
+            </form>
+            {% if not account.is_active %}
+            <form method="post" action="{{ url_for('auth.admin_delete_teacher', account_id=account.id) }}" class="mt-2"
+              onsubmit="return window.confirm('Yakin ingin menghapus guru ini secara permanen dari daftar?');">
+              {{ form.csrf_token }}
+              <button class="btn btn-sm btn-outline-danger" type="submit">Hapus Guru</button>
+            </form>
+            {% endif %}
+          </td>
+        </tr>
+      {% else %}
+        <tr><td colspan="4"><div class="empty-state"><span class="empty-state-icon">{{ icon("profile") }}</span><strong>Belum ada akun resmi</strong><span>Perbarui pencarian untuk menampilkan data akun.</span></div></td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

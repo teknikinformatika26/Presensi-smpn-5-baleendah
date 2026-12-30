@@ -1,0 +1,108 @@
+{% from "_icons.html" import icon %}
+{% set sidebar_role = active_role|default(session.get("active_role")) %}
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+        <div class="sidebar-logo">
+            <img
+                src="{{ url_for('static', filename='img/logo_sekolah_compact.png') }}"
+                alt="Logo SMP Negeri 5 Baleendah"
+            >
+        </div>
+        <div class="brand-text">
+            <strong>Sistem Presensi</strong>
+            <span>Mata Pelajaran</span>
+            <small>SMP Negeri 5 Baleendah</small>
+        </div>
+    </div>
+
+    <nav class="sidebar-nav" aria-label="Navigasi utama">
+        <a
+            href="{{ url_for('index') }}"
+            class="sidebar-link{% if request.endpoint == 'index' %} active{% endif %}"
+        >
+            {{ icon("home", "nav-icon") }}
+            <span>Dashboard</span>
+        </a>
+
+        {% if sidebar_role == "GURU" %}
+        <a
+            href="{{ url_for('school.attendance') }}"
+            class="sidebar-link{% if request.endpoint in ['school.attendance', 'school.take_attendance'] %} active{% endif %}"
+        >
+            {{ icon("check", "nav-icon") }}
+            <span>Presensi</span>
+        </a>
+        {% endif %}
+
+        {% if sidebar_role == "WALI_KELAS" %}
+        <a
+            href="{{ url_for('school.students') }}"
+            class="sidebar-link{% if request.endpoint == 'school.students' %} active{% endif %}"
+        >
+            {{ icon("student", "nav-icon") }}
+            <span>Daftar Siswa</span>
+        </a>
+        {% endif %}
+
+        {% if sidebar_role == "ADMIN" %}
+        <a
+            href="{{ url_for('school.teachers') }}"
+            class="sidebar-link{% if request.endpoint in ['school.teachers', 'auth.admin_accounts', 'auth.admin_update_account', 'auth.admin_reset_password'] %} active{% endif %}"
+        >
+            {{ icon("teacher", "nav-icon") }}
+            <span>Data Guru &amp; Akun</span>
+        </a>
+        <a
+            href="{{ url_for('school.classes') }}"
+            class="sidebar-link{% if request.endpoint in ['school.classes', 'school.students'] %} active{% endif %}"
+        >
+            {{ icon("building", "nav-icon") }}
+            <span>Data Kelas &amp; Siswa</span>
+        </a>
+        {% endif %}
+
+        <a
+            href="{{ url_for('school.schedules') }}"
+            class="sidebar-link{% if request.endpoint in ['school.schedules', 'school.subjects'] %} active{% endif %}"
+        >
+            {{ icon("calendar", "nav-icon") }}
+            <span>Jadwal Pelajaran</span>
+        </a>
+
+        {% if sidebar_role in ["ADMIN", "WALI_KELAS"] %}
+        <a
+            href="{{ url_for('school.attendance_report') }}"
+            class="sidebar-link{% if request.endpoint in ['school.attendance_report', 'school.export_attendance_report'] %} active{% endif %}"
+        >
+            {{ icon("report", "nav-icon") }}
+            <span>Rekap Kehadiran</span>
+        </a>
+        {% endif %}
+
+        <a
+            href="{{ url_for('auth.profile') }}"
+            class="sidebar-link{% if request.endpoint in ['auth.profile', 'auth.change_password'] %} active{% endif %}"
+        >
+            {{ icon("profile", "nav-icon") }}
+            <span>Profil Saya</span>
+        </a>
+    </nav>
+
+    <div class="sidebar-profile">
+        <span class="sidebar-profile-avatar" aria-hidden="true">{{ current_user.username[:1]|upper }}</span>
+        <span class="sidebar-profile-copy">
+            <strong>{{ display_name|default(current_user.username, true) }}</strong>
+            <span>{{ {"GURU": "Guru", "WALI_KELAS": "Wali Kelas", "ADMIN": "Administrasi"}.get(sidebar_role, "Pengguna") }}</span>
+        </span>
+    </div>
+
+    <div class="sidebar-bottom">
+        <form action="{{ url_for('auth.logout') }}" method="post">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <button type="submit" class="sidebar-link logout-link">
+                {{ icon("logout", "nav-icon") }}
+                <span>Keluar</span>
+            </button>
+        </form>
+    </div>
+</aside>

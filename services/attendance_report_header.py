@@ -1,0 +1,10 @@
+from data.seed_official_data import ACADEMIC_YEAR
+
+
+SCHOOL_REPORT_HEADER = (
+    "PEMERINTAH KABUPATEN BANDUNG",
+    "DINAS PENDIDIKAN",
+    "SMP NEGERI 5 BALEENDAH",
+    "ABSEN KELAS",
+    f"TAHUN PELAJARAN {ACADEMIC_YEAR.replace('/', '-')}",
+)

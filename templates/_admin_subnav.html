@@ -1,0 +1,26 @@
+{% set role_for_subnav = active_role|default(session.get("active_role")) %}
+{% if role_for_subnav == "ADMIN" %}
+  {% if admin_tab_group == "teachers" %}
+    {% set tabs = [
+      ("Data Guru", "school.teachers", ["school.teachers"]),
+      ("Kelola Akun", "auth.admin_accounts", ["auth.admin_accounts", "auth.admin_update_account", "auth.admin_reset_password"])
+    ] %}
+  {% elif admin_tab_group == "classes" %}
+    {% set tabs = [
+      ("Data Kelas", "school.classes", ["school.classes"]),
+      ("Data Siswa", "school.students", ["school.students"])
+    ] %}
+  {% else %}
+    {% set tabs = [
+      ("Jadwal Pelajaran", "school.schedules", ["school.schedules"]),
+      ("Mata Pelajaran", "school.subjects", ["school.subjects"])
+    ] %}
+  {% endif %}
+  <nav class="nav nav-tabs mb-3" aria-label="Navigasi administrasi">
+    {% for label, endpoint, active_endpoints in tabs %}
+    <a class="nav-link{{ ' active' if request.endpoint in active_endpoints else '' }}"
+       href="{{ url_for(endpoint) }}"
+       {% if request.endpoint in active_endpoints %}aria-current="page"{% endif %}>{{ label }}</a>
+    {% endfor %}
+  </nav>
+{% endif %}

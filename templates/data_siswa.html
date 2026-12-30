@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Data Siswa | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/school.css') }}?v=20261227">
+{% endblock %}
+{% block content %}
+<section class="school-feature">
+  {% set admin_tab_group = "classes" %}
+  {% include "_admin_subnav.html" %}
+  <form method="get" class="feature-filters">
+    {% if active_role == "ADMIN" %}
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-class">Kelas</label>
+      <select class="form-select" id="filter-class" name="class">
+        <option value="">Semua kelas</option>
+        {% for school_class in classes %}
+        <option value="{{ school_class.name }}" {{ "selected" if selected_class == school_class.name else "" }}>{{ school_class.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="search-student">Cari siswa</label>
+      <input class="form-control" id="search-student" name="q" value="{{ search }}" placeholder="Nama atau NIS">
+    </div>
+    <button class="btn btn-emerald" type="submit">Cari</button>
+  </form>
+
+  <div class="table-responsive desktop-feature-table">
+    <table class="table table-hover align-middle feature-table">
+      <thead><tr><th scope="col">No.</th><th scope="col">Kelas</th><th scope="col">NIS</th><th scope="col">Nama</th><th scope="col">Jenis kelamin</th></tr></thead>
+      <tbody>
+      {% for student in roster %}
+        <tr><td>{{ loop.index }}</td><td>{{ student.class_name }}</td><td>{{ student.nis }}</td><td>{{ student.name }}</td><td>{{ student.gender or "—" }}</td></tr>
+      {% else %}
+        <tr><td colspan="5" class="text-center py-4">Siswa tidak ditemukan.</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="mobile-student-list" aria-label="Daftar siswa">
+    {% for student in roster %}
+    <article class="mobile-student-card">
+      <strong>{{ student.name }}</strong>
+      <div class="mobile-card-meta">
+        <span>NIS</span><span>{{ student.nis }}</span>
+        <span>Kelas</span><span>{{ student.class_name }}</span>
+        <span>Gender</span><span>{{ student.gender or "—" }}</span>
+      </div>
+    </article>
+    {% else %}
+    <div class="alert alert-light border">Siswa tidak ditemukan.</div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

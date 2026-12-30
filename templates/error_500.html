@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}Terjadi Kesalahan | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block content %}
+<section class="auth-card compact-card auth-state-card" role="alert">
+  <span class="auth-page-icon is-error">{{ icon("alert") }}</span>
+  <h1 class="h3">Terjadi kesalahan</h1>
+  <p>Permintaan belum dapat diproses. Silakan coba kembali atau hubungi administrator.</p>
+  <a class="btn btn-emerald" href="{{ url_for('index') }}">{{ icon("chevron-left") }} Kembali</a>
+</section>
+{% endblock %}

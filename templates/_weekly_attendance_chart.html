@@ -1,0 +1,61 @@
+<article class="panel weekly-panel"
+         data-weekly-attendance
+         data-endpoint="{{ url_for('weekly_attendance_api') }}"
+         data-selected-index="{{ weekly_chart.selected_day_index }}">
+    {% set selected_day = weekly_chart.days[weekly_chart.selected_day_index] %}
+    <header class="weekly-heading">
+        <h2>Kehadiran minggu ini</h2>
+        <p data-week-period>{{ weekly_chart.period_label }}</p>
+        <small class="weekly-unit">Jumlah status dalam jam pelajaran</small>
+    </header>
+
+    <div class="weekly-tubes" role="group" aria-label="Kehadiran hari kerja minggu ini">
+        {% for day in weekly_chart.days %}
+        <button class="attendance-tube is-{{ day.state }}{% if day.is_perfect %} is-perfect{% elif day.has_data %} has-absence{% endif %}"
+                type="button"
+                data-index="{{ loop.index0 }}"
+                data-date="{{ day.date }}"
+                data-label="{{ day.label }}"
+                data-date-label="{{ day.date_label }}"
+                data-state="{{ day.state }}"
+                data-holiday-name="{{ day.holiday_name }}"
+                data-hadir="{{ day.hadir }}"
+                data-sakit="{{ day.sakit }}"
+                data-izin="{{ day.izin }}"
+                data-alpa="{{ day.alpa }}"
+                data-percentage="{{ day.percentage if day.percentage is not none else '' }}"
+                aria-pressed="{{ 'true' if loop.index0 == weekly_chart.selected_day_index else 'false' }}"
+                aria-describedby="weekly-attendance-detail">
+            <span class="tube-percentage">{{ day.percentage_label }}</span>
+            <span class="tube-shell">
+                {% if day.state == "data" %}
+                <span class="tube-water" data-water style="--water-level: {{ day.percentage }}%;">
+                    <span class="tube-wave tube-wave-front"></span>
+                    <span class="tube-wave tube-wave-back"></span>
+                </span>
+                {% elif day.state == "holiday" %}
+                <span class="tube-holiday-label">Libur</span>
+                {% elif day.state == "pending" %}
+                <span class="tube-empty-mark">–</span>
+                {% endif %}
+            </span>
+            <span class="tube-day">{{ day.label }}</span>
+            <span class="tube-date">{{ day.date_label }}</span>
+        </button>
+        {% endfor %}
+    </div>
+
+    <div class="weekly-detail"
+         id="weekly-attendance-detail"
+         role="status"
+         aria-live="polite"
+         aria-atomic="true">
+        {% if selected_day.state == "holiday" %}
+        {{ selected_day.label }} · Libur{% if selected_day.holiday_name %}: {{ selected_day.holiday_name }}{% endif %}
+        {% elif selected_day.has_data %}
+        {{ selected_day.label }} · Hadir {{ selected_day.hadir }} · Sakit {{ selected_day.sakit }} · Izin {{ selected_day.izin }} · Alpa {{ selected_day.alpa }}
+        {% else %}
+        {{ selected_day.label }} · belum terisi
+        {% endif %}
+    </div>
+</article>

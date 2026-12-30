@@ -1,0 +1,253 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}Profil Saya | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/profil.css') }}?v=20261227">
+{% endblock %}
+{% block content %}
+<section class="pf-page" aria-labelledby="pf-page-title">
+  <header class="pf-hero">
+    <div class="pf-avatar-wrap">
+      <div class="pf-avatar {{ avatar_tone }}">
+        <div id="pf-avatar-fallback" class="pf-avatar-fallback" {% if profile_photo_exists %}hidden{% endif %} aria-hidden="true">{{ initials }}</div>
+        <img
+          id="pf-avatar-image"
+          class="pf-avatar-image"
+          alt="Foto profil {{ display_name }}"
+          {% if not profile_photo_exists %}hidden{% endif %}
+          {% if profile_photo_url %}src="{{ profile_photo_url }}"{% endif %}
+        >
+      </div>
+    </div>
+
+    <div class="pf-hero-copy">
+      <h1 id="pf-page-title">{{ display_name }}</h1>
+      <div class="pf-role-badges" aria-label="Peran akun">
+        {% for role in account_roles %}
+        <span class="pf-role-badge{% if role.code == 'ADMIN' %} pf-role-badge-admin{% endif %}">{{ role.label }}</span>
+        {% else %}
+        <span class="pf-role-badge">Belum ada peran</span>
+        {% endfor %}
+      </div>
+    </div>
+
+    {% if teacher %}
+    <div class="pf-photo-panel">
+      <form
+        id="pf-photo-form"
+        class="pf-photo-form"
+        method="post"
+        action="{{ url_for('auth.upload_profile_photo') }}"
+        enctype="multipart/form-data"
+      >
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input
+          id="pf-photo-input"
+          class="pf-file-input"
+          type="file"
+          name="photo"
+          accept="image/jpeg,image/png,image/webp"
+          aria-label="Pilih foto profil JPG, PNG, atau WebP"
+        >
+        <label class="pf-action pf-action-light" for="pf-photo-input" aria-label="Ubah foto profil">
+          Ubah foto
+        </label>
+        <button class="pf-action pf-action-save" type="submit" aria-label="Simpan foto profil">
+          Simpan foto
+        </button>
+        <p id="pf-photo-status" class="pf-photo-status" aria-live="polite">
+          JPG, PNG, atau WebP · maksimal 2 MB
+        </p>
+      </form>
+
+      {% if profile_photo_exists %}
+      <form
+        id="pf-delete-photo-form"
+        class="pf-delete-form"
+        method="post"
+        action="{{ url_for('auth.delete_profile_photo') }}"
+      >
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="pf-action pf-action-delete" type="submit" aria-label="Hapus foto profil">
+          Hapus foto
+        </button>
+      </form>
+      {% endif %}
+    </div>
+    {% endif %}
+  </header>
+
+  <div class="pf-card-grid">
+    <section class="pf-card" aria-labelledby="pf-identity-title">
+      <div class="pf-card-heading">
+        <span class="pf-card-icon" aria-hidden="true">01</span>
+        <div>
+          <p class="pf-card-kicker">DATA AKUN</p>
+          <h2 id="pf-identity-title">Identitas</h2>
+        </div>
+      </div>
+      <dl class="pf-detail-list">
+        <div class="pf-detail-item">
+          <dt>Nama lengkap</dt>
+          <dd>{{ display_name }}</dd>
+        </div>
+        <div class="pf-detail-item">
+          <dt>{{ identity_type or "Jenis identitas" }}</dt>
+          <dd>{{ identity_number or "—" }}</dd>
+        </div>
+        <div class="pf-detail-item">
+          <dt>Username</dt>
+          <dd>{{ user.username or "—" }}</dd>
+        </div>
+        <div class="pf-detail-item">
+          <dt>Status akun</dt>
+          <dd><span class="pf-status">{{ account_status }}</span></dd>
+        </div>
+        <div class="pf-detail-item">
+          <dt>Terakhir login</dt>
+          <dd>{{ last_login }}</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="pf-card" aria-labelledby="pf-role-title">
+      <div class="pf-card-heading">
+        <span class="pf-card-icon" aria-hidden="true">02</span>
+        <div>
+          <p class="pf-card-kicker">TANGGUNG JAWAB</p>
+          <h2 id="pf-role-title">Peran &amp; Tugas</h2>
+        </div>
+      </div>
+      <div class="pf-role-summary">
+        <span class="pf-muted-label">Peran aktif</span>
+        <strong class="pf-active-role-value">{{ active_role_label }}</strong>
+      </div>
+      <div class="pf-homeroom">
+        <span class="pf-muted-label">Wali kelas</span>
+        {% if homeroom_class %}
+        <strong class="pf-homeroom-name">{{ homeroom_class.name }}</strong>
+        <span class="pf-homeroom-count">{{ homeroom_student_count }} siswa aktif</span>
+        {% else %}
+        <span class="pf-empty-value">Belum ditetapkan</span>
+        {% endif %}
+      </div>
+    </section>
+
+    <section class="pf-card pf-card-wide" aria-labelledby="pf-teaching-title">
+      <div class="pf-card-heading">
+        <span class="pf-card-icon" aria-hidden="true">03</span>
+        <div>
+          <p class="pf-card-kicker">JADWAL AKTIF TAHUN AJARAN {{ academic_year }}</p>
+          <h2 id="pf-teaching-title">Mengajar</h2>
+        </div>
+      </div>
+      <div class="pf-teaching-grid">
+        <div class="pf-teaching-group">
+          <h3>Mata pelajaran</h3>
+          <ul class="pf-chip-list" aria-label="Daftar mata pelajaran">
+            {% for subject in teaching_subjects %}
+            <li class="pf-chip">{{ subject }}</li>
+            {% else %}
+            <li class="pf-empty-value">Belum ada jadwal aktif</li>
+            {% endfor %}
+          </ul>
+        </div>
+        <div class="pf-teaching-group">
+          <h3>Kelas</h3>
+          <ul class="pf-chip-list" aria-label="Daftar kelas yang diajar">
+            {% for class_name in teaching_classes %}
+            <li class="pf-chip pf-chip-class">{{ class_name }}</li>
+            {% else %}
+            <li class="pf-empty-value">Belum ada kelas</li>
+            {% endfor %}
+          </ul>
+          {% if has_class_restrictions and weekly_period_count == 0 %}
+          <p class="form-text mt-2">Kelas ini diizinkan oleh admin. Presensi belum tersedia sampai jadwal KBM aktif ditambahkan.</p>
+          {% endif %}
+        </div>
+        <div class="pf-teaching-group">
+          <h3>Shift</h3>
+          <ul class="pf-chip-list" aria-label="Shift mengajar">
+            {% for shift in teaching_shifts %}
+            <li class="pf-shift-badge">{{ shift }}</li>
+            {% else %}
+            <li class="pf-empty-value">—</li>
+            {% endfor %}
+          </ul>
+        </div>
+        <div class="pf-period-total" aria-label="Jumlah jam pelajaran per minggu">
+          <span class="pf-muted-label">Total jam pelajaran per minggu</span>
+          <strong>{{ weekly_period_count }}</strong>
+          <span>slot aktif</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="pf-card pf-card-wide pf-security-card" aria-labelledby="pf-security-title">
+      <div class="pf-card-heading">
+        <span class="pf-card-icon" aria-hidden="true">04</span>
+        <div>
+          <p class="pf-card-kicker">PERLINDUNGAN AKUN</p>
+          <h2 id="pf-security-title">Keamanan</h2>
+        </div>
+      </div>
+      {% if must_change_password %}
+      <div class="pf-password-warning" role="alert">
+        <p>Kata sandi awal masih digunakan. Demi keamanan, Anda dapat menggantinya kapan saja.</p>
+        <a class="pf-action pf-action-warning" href="{{ url_for('auth.change_password') }}">
+          Ganti kata sandi
+        </a>
+      </div>
+      {% else %}
+      <div class="pf-security-content">
+        <p>Kata sandi melindungi akses ke data presensi dan informasi akun Anda.</p>
+        <a class="pf-action pf-action-primary" href="{{ url_for('auth.change_password') }}">
+          Ganti kata sandi
+        </a>
+      </div>
+      {% endif %}
+    </section>
+  </div>
+
+  <a class="pf-back-link" href="{{ url_for('index') }}" aria-label="Kembali ke dashboard">
+    {{ icon("chevron-left") }} Kembali ke dashboard
+  </a>
+</section>
+
+{% if teacher %}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const photoInput = document.getElementById("pf-photo-input");
+  const preview = document.getElementById("pf-avatar-image");
+  const fallback = document.getElementById("pf-avatar-fallback");
+  const status = document.getElementById("pf-photo-status");
+  const deleteForm = document.getElementById("pf-delete-photo-form");
+
+  if (photoInput) {
+    photoInput.addEventListener("change", function () {
+      const file = photoInput.files && photoInput.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.addEventListener("load", function () {
+        preview.src = reader.result;
+        preview.hidden = false;
+        fallback.hidden = true;
+        status.textContent = "Pratinjau siap. Simpan untuk memperbarui foto.";
+      });
+      reader.addEventListener("error", function () {
+        status.textContent = "Pratinjau foto tidak dapat dibuka.";
+      });
+      reader.readAsDataURL(file);
+    });
+  }
+
+  if (deleteForm) {
+    deleteForm.addEventListener("submit", function (event) {
+      if (!window.confirm("Hapus foto profil Anda?")) event.preventDefault();
+    });
+  }
+});
+</script>
+{% endif %}
+{% endblock %}

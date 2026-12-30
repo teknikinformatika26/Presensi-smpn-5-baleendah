@@ -1,0 +1,84 @@
+{% macro icon(name, classes="") -%}
+<svg class="icon {{ classes }}" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+     stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+     aria-hidden="true" focusable="false">
+    {% if name == "home" %}
+    <path d="m3 10 9-7 9 7"/>
+    <path d="M5 9.5V21h14V9.5M9 21v-7h6v7"/>
+    {% elif name == "check" %}
+    <path d="m5 12 4 4L19 6"/>
+    {% elif name == "student" %}
+    <circle cx="9" cy="8" r="3.5"/>
+    <path d="M2.5 20v-1.5a6.5 6.5 0 0 1 13 0V20M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14a5.5 5.5 0 0 1 3.5 5.2V20"/>
+    {% elif name == "settings" %}
+    <circle cx="12" cy="12" r="3"/>
+    <path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.7 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.7-1l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.7-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.7 1l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1-.1 1.9Z"/>
+    {% elif name == "teacher" %}
+    <path d="M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16M2 21h20"/>
+    <circle cx="12" cy="9" r="2.5"/>
+    <path d="M7.5 17a4.5 4.5 0 0 1 9 0"/>
+    {% elif name == "building" %}
+    <path d="M3 21h18M5 21V4h14v17M9 8h2m2 0h2M9 12h2m2 0h2M9 16h2m2 0h2"/>
+    {% elif name == "book" %}
+    <path d="M12 7v14m0-14C9 4.5 6 4 3 5v14c3-1 6-.5 9 2m0-14c3-2.5 6-3 9-2v14c-3-1-6-.5-9 2"/>
+    {% elif name == "calendar" %}
+    <rect x="3" y="5" width="18" height="16" rx="2"/>
+    <path d="M16 3v4M8 3v4M3 10h18"/>
+    {% elif name == "report" %}
+    <path d="M4 20V10m5 10V4m5 16v-7m5 7V7"/>
+    {% elif name == "download" %}
+    <path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>
+    {% elif name == "profile" %}
+    <circle cx="12" cy="8" r="4"/>
+    <path d="M4 21a8 8 0 0 1 16 0"/>
+    {% elif name == "logout" %}
+    <path d="M10 17l5-5-5-5m5 5H3"/>
+    <path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/>
+    {% elif name == "menu" %}
+    <path d="M4 6h16M4 12h16M4 18h16"/>
+    {% elif name == "sun" %}
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+    {% elif name == "clock" %}
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 7v5l3 2"/>
+    {% elif name == "lock" %}
+    <rect x="4" y="10" width="16" height="11" rx="2"/>
+    <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/>
+    {% elif name == "key" %}
+    <circle cx="8" cy="15" r="4"/>
+    <path d="m11 12 9-9m-4 0h4v4m-7 8h7"/>
+    {% elif name == "shield" %}
+    <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+    <path d="m9 12 2 2 4-4"/>
+    {% elif name == "search" %}
+    <circle cx="10.8" cy="10.8" r="6.8"/>
+    <path d="m16 16 5 5"/>
+    {% elif name == "chevron-right" %}
+    <path d="m9 18 6-6-6-6"/>
+    {% elif name == "chevron-left" %}
+    <path d="m15 18-6-6 6-6"/>
+    {% elif name == "eye" %}
+    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/>
+    <circle cx="12" cy="12" r="3"/>
+    {% elif name == "edit" %}
+    <path d="m14 5 5 5M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/>
+    {% elif name == "spreadsheet" %}
+    <rect x="4" y="3" width="16" height="18" rx="2"/>
+    <path d="M4 9h16M4 15h16M10 9v12m5-12v12"/>
+    {% elif name == "file-pdf" %}
+    <path d="M6 2h8l4 4v16H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/>
+    <path d="M14 2v5h5M7 16h2a1.5 1.5 0 0 0 0-3H7v5m5 0v-5h1a2.5 2.5 0 0 1 0 5h-1m5-5v5m0-5h3m-3 2.5h2"/>
+    {% elif name == "file-csv" %}
+    <path d="M6 2h8l4 4v16H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/>
+    <path d="M14 2v5h5M10 12a2 2 0 1 0 0 4m4-4v4m0-2h2m0-2v4m3-4h2l-2 2h2"/>
+    {% elif name == "chevron-down" %}
+    <path d="m6 9 6 6 6-6"/>
+    {% elif name == "arrow-up-right" %}
+    <path d="M7 17 17 7M8 7h9v9"/>
+    {% elif name == "alert" %}
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 8v5m0 3h.01"/>
+    {% endif %}
+</svg>
+{%- endmacro %}

@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}Jadwal Pelajaran | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/school.css') }}?v=20261227">
+{% endblock %}
+{% block content %}
+<section class="school-feature">
+  {% set admin_tab_group = "schedule" %}
+  {% include "_admin_subnav.html" %}
+  <form method="get" class="feature-filters">
+    {% if active_role == "ADMIN" %}
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-class">Kelas</label>
+      <select class="form-select" id="filter-class" name="class">
+        <option value="">Semua kelas</option>
+        {% for school_class in classes %}
+        <option value="{{ school_class.name }}" {{ "selected" if selected_class == school_class.name else "" }}>{{ school_class.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-shift">Shift</label>
+      <select class="form-select" id="filter-shift" name="shift">
+        <option value="">Semua shift</option>
+        <option value="PAGI" {{ "selected" if selected_shift == "PAGI" else "" }}>Pagi</option>
+        <option value="SIANG" {{ "selected" if selected_shift == "SIANG" else "" }}>Siang</option>
+      </select>
+    </div>
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-day">Hari</label>
+      <select class="form-select" id="filter-day" name="day">
+        <option value="">Semua hari</option>
+        {% for day_number, day_name in day_names.items() %}
+        <option value="{{ day_number }}" {{ "selected" if selected_day == day_number|string else "" }}>{{ day_name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <button class="btn btn-emerald" type="submit">Terapkan</button>
+  </form>
+
+  <div class="table-responsive desktop-feature-table">
+    <table class="table table-hover align-middle feature-table">
+      <thead>
+        <tr><th scope="col">Hari</th><th scope="col">Shift</th><th scope="col">Jam ke</th><th scope="col">Waktu</th><th scope="col">Kelas</th><th scope="col">Mata pelajaran</th><th scope="col">Guru</th></tr>
+      </thead>
+      <tbody>
+      {% for slot in slots %}
+        <tr>
+          <td>{{ day_names[slot.weekday] }}</td>
+          <td><span class="badge text-bg-success">{{ slot.shift }}</span></td>
+          <td>{{ slot.period }}</td>
+          <td>{{ slot.start_time }}–{{ slot.end_time }}</td>
+          <td>{{ slot.class_name }}</td>
+          <td>{{ slot.subject }}</td>
+          <td>{{ slot.teacher_name }}</td>
+        </tr>
+      {% else %}
+        <tr><td colspan="7" class="text-center py-4">Tidak ada jadwal untuk filter yang dipilih.</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="mobile-schedule-list" aria-label="Daftar jadwal pelajaran">
+    {% for slot in slots %}
+    <article class="mobile-schedule-card">
+      <div class="d-flex justify-content-between gap-2">
+        <strong>{{ slot.subject }}</strong>
+        <span class="badge text-bg-success">{{ slot.shift }}</span>
+      </div>
+      <div class="mobile-card-meta">
+        <span>Hari</span><span>{{ day_names[slot.weekday] }}</span>
+        <span>Jam</span><span>{{ slot.period }} · {{ slot.start_time }}–{{ slot.end_time }}</span>
+        <span>Kelas</span><span>{{ slot.class_name }}</span>
+        <span>Guru</span><span>{{ slot.teacher_name }}</span>
+      </div>
+    </article>
+    {% else %}
+    <div class="alert alert-light border">Tidak ada jadwal untuk filter yang dipilih.</div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

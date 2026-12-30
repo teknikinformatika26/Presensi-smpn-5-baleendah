@@ -1,0 +1,159 @@
+{% extends "base.html" %}
+{% block title %}Isi Presensi {{ slot.class_name }} | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/school.css') }}?v=20261227">
+{% endblock %}
+{% block content %}
+<section class="school-feature">
+  <div class="feature-heading">
+
+    <div class="d-flex flex-wrap gap-2">
+          </div>
+  </div>
+
+  {% if not can_edit %}
+  <div class="alert alert-info" role="status">{{ read_only_message }}</div>
+  {% endif %}
+  <div id="shift-window-expired" class="alert alert-warning" role="alert" hidden></div>
+
+  <form method="post" id="attendance-form" data-dirty="false">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <input type="hidden" name="attendance_date" value="{{ attendance_date }}">
+    {% if can_edit %}
+    {% for student in students %}
+    <input type="hidden" name="status_{{ student._id }}" value="{{ previous_statuses.get(student._id|string, '') }}" data-attendance-value="{{ student._id }}">
+    {% endfor %}
+    <div class="attendance-search">
+      <input class="form-control" type="search" id="student-search" placeholder="Cari nama atau NIS" aria-label="Cari siswa">
+      <button class="btn btn-outline-success" type="button" id="mark-all-present">Hadir semua</button>
+    </div>
+    {% endif %}
+    <div class="table-responsive desktop-feature-table">
+      <table class="table table-hover align-middle feature-table attendance-table">
+        <thead><tr><th scope="col">No.</th><th scope="col">NIS</th><th scope="col">Nama siswa</th><th scope="col">Hadir</th><th scope="col">Sakit</th><th scope="col">Izin</th><th scope="col">Alpa</th></tr></thead>
+        <tbody>
+        {% for student in students %}
+          <tr data-search="{{ (student.name ~ ' ' ~ student.nis)|lower }}">
+            <td>{{ loop.index }}</td>
+            <td>{{ student.nis }}</td>
+            <td>{{ student.name }}</td>
+            {% for status, label in status_names.items() %}
+            <td class="text-center">
+              <label class="desktop-status-option status-{{ status|lower }}">
+                <input class="attendance-status-input" type="radio"
+                       id="desktop_status_{{ student._id }}_{{ status }}"
+                       name="desktop_status_{{ student._id }}" value="{{ status }}"
+                       data-attendance-student="{{ student._id }}"
+                       aria-label="{{ label }}: {{ student.name }}"
+                       {% if previous_statuses.get(student._id|string) == status %}checked{% endif %}
+                       {% if not can_edit %}disabled{% endif %}>
+                <span aria-hidden="true">{{ status }}</span>
+              </label>
+            </td>
+            {% endfor %}
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <div class="mobile-attendance-cards" aria-label="Daftar siswa presensi">
+      {% for student in students %}
+      <article class="mobile-student-card" data-search="{{ (student.name ~ ' ' ~ student.nis)|lower }}">
+        <div class="student-identity">
+          <strong>{{ student.name }}</strong>
+          <span class="text-muted">NIS {{ student.nis }}</span>
+        </div>
+        <div class="attendance-status-grid" role="radiogroup" aria-label="Status {{ student.name }}">
+          {% for status, label in status_names.items() %}
+          <div class="attendance-status-option status-{{ status|lower }}">
+            <input type="radio" id="mobile_status_{{ student._id }}_{{ status }}"
+                   name="mobile_status_{{ student._id }}" value="{{ status }}"
+                   data-attendance-student="{{ student._id }}"
+                   aria-label="{{ label }}: {{ student.name }}"
+                   {% if previous_statuses.get(student._id|string) == status %}checked{% endif %}
+                   {% if not can_edit %}disabled{% endif %}>
+            <label for="mobile_status_{{ student._id }}_{{ status }}">{{ label }}</label>
+          </div>
+          {% endfor %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% if can_edit %}
+    <div class="attendance-action-bar">
+      <button class="btn btn-emerald" type="submit" id="save-attendance">Simpan</button>
+    </div>
+    {% endif %}
+  </form>
+</section>
+{% if refresh_after_ms is not none %}
+<script>
+window.setTimeout(function () {
+  const form = document.getElementById("attendance-form");
+  if (form && form.dataset.dirty === "true") {
+    form.querySelectorAll("input:not([type=hidden]), button").forEach(function (control) {
+      control.disabled = true;
+    });
+    const saveButton = document.getElementById("save-attendance");
+    if (saveButton) saveButton.remove();
+    const notice = document.getElementById("shift-window-expired");
+    notice.hidden = false;
+    notice.textContent = "Waktu shift telah berakhir. Perubahan yang belum disimpan tidak dapat disimpan. Muat ulang halaman untuk melihat data terakhir yang tersimpan.";
+    return;
+  }
+  window.location.reload();
+}, {{ refresh_after_ms|int }});
+</script>
+{% endif %}
+{% if can_edit %}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.querySelector(".school-feature form");
+  function setStudentStatus(studentId, status) {
+    if (!form) return;
+    form.querySelectorAll('[data-attendance-student="' + studentId + '"]').forEach(function (input) {
+      input.checked = input.value === status;
+    });
+    const submittedValue = form.querySelector('[data-attendance-value="' + studentId + '"]');
+    if (submittedValue) submittedValue.value = status;
+  }
+
+  if (form) {
+    form.addEventListener("change", function (event) {
+      const input = event.target;
+      if (input.matches("input[data-attendance-student]")) {
+        form.dataset.dirty = "true";
+        setStudentStatus(input.dataset.attendanceStudent, input.value);
+      }
+    });
+  }
+
+  const search = document.getElementById("student-search");
+  if (search) {
+    search.addEventListener("input", function () {
+      const query = search.value.trim().toLowerCase();
+      document.querySelectorAll(".desktop-feature-table tbody tr, .mobile-attendance-cards .mobile-student-card").forEach(function (studentRow) {
+        studentRow.hidden = Boolean(query && !studentRow.dataset.search.includes(query));
+      });
+    });
+  }
+  const markAll = document.getElementById("mark-all-present");
+  if (markAll && form) {
+    markAll.addEventListener("click", function () {
+      form.dataset.dirty = "true";
+      form.querySelectorAll("[data-attendance-value]").forEach(function (input) {
+        setStudentStatus(input.dataset.attendanceValue, "H");
+      });
+    });
+  }
+  const saveButton = document.getElementById("save-attendance");
+  if (form && saveButton) {
+    form.addEventListener("submit", function () {
+      saveButton.disabled = true;
+      saveButton.textContent = "Menyimpan...";
+    });
+  }
+});
+</script>
+{% endif %}
+{% endblock %}

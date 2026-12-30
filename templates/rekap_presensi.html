@@ -1,0 +1,207 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}Rekap Kehadiran | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/school.css') }}?v=20261227">
+{% endblock %}
+{% block content %}
+<section class="school-feature">
+  {% if active_role == "ADMIN" %}
+  <div class="feature-heading">
+  </div>
+
+  <form method="get" class="feature-filters" aria-label="Filter rekap kehadiran bulanan">
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-month">Bulan</label>
+      <select class="form-select" id="filter-month" name="month">
+        {% for month_number, month_name in report.month_options %}
+        <option value="{{ month_number }}" {{ "selected" if report.month == month_number else "" }}>{{ month_name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-year">Tahun</label>
+      <input class="form-control" type="number" id="filter-year" name="year"
+        min="2000" max="2100" value="{{ report.year }}">
+    </div>
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-shift">Shift</label>
+      <select class="form-select" id="filter-shift" name="shift">
+        <option value="ALL" {{ "selected" if report.shift == "ALL" else "" }}>Semua Shift</option>
+        <option value="PAGI" {{ "selected" if report.shift == "PAGI" else "" }}>PAGI</option>
+        <option value="SIANG" {{ "selected" if report.shift == "SIANG" else "" }}>SIANG</option>
+      </select>
+    </div>
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-class">Kelas</label>
+      <select class="form-select" id="filter-class" name="class">
+        <option value="">Semua kelas</option>
+        {% for school_class in report.classes %}
+        <option value="{{ school_class.name }}" {{ "selected" if report.selected_class == school_class.name else "" }}>{{ school_class.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-subject">Mata Pelajaran</label>
+      <select class="form-select" id="filter-subject" name="subject">
+        <option value="">Semua Mata Pelajaran</option>
+        {% for subject in report.subject_options %}
+        <option value="{{ subject }}" {{ "selected" if report.subject == subject else "" }}>{{ subject }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <button class="btn btn-emerald" type="submit">Tampilkan</button>
+    <div class="dropdown">
+      <button class="btn btn-outline-success dropdown-toggle" type="button"
+        id="monthlyExportMenu" data-bs-toggle="dropdown" aria-expanded="false">
+        {{ icon("download") }} Ekspor Laporan
+      </button>
+      <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="monthlyExportMenu">
+        {% if report.has_attendance or report.class_shift_mismatch %}
+        <li><a class="dropdown-item" href="{{ url_for('school.export_monthly_attendance_workbook', month=report.month, year=report.year, shift=report.shift, **{'class': report.selected_class, 'subject': report.subject}) }}">Unduh XLSX (Bulanan)</a></li>
+        <li><a class="dropdown-item" href="{{ url_for('school.export_monthly_attendance_pdf', month=report.month, year=report.year, shift=report.shift, **{'class': report.selected_class, 'subject': report.subject}) }}">Unduh PDF (Bulanan)</a></li>
+        <li><a class="dropdown-item" href="{{ url_for('school.export_monthly_attendance_csv', month=report.month, year=report.year, shift=report.shift, **{'class': report.selected_class, 'subject': report.subject}) }}">Unduh CSV (Bulanan)</a></li>
+        {% else %}
+        <li><span class="dropdown-item disabled" aria-disabled="true">Unduh XLSX (Bulanan)</span></li>
+        <li><span class="dropdown-item disabled" aria-disabled="true">Unduh PDF (Bulanan)</span></li>
+        <li><span class="dropdown-item disabled" aria-disabled="true">Unduh CSV (Bulanan)</span></li>
+        {% endif %}
+      </ul>
+    </div>
+  </form>
+
+  <div class="status-summary" aria-label="Akumulasi kehadiran bulanan">
+    {% for status, label in status_names.items() %}
+    {% set status_card_class = {
+      "H": "border-success bg-success-subtle",
+      "S": "border-primary bg-primary-subtle",
+      "I": "border-warning bg-warning-subtle",
+      "A": "border-danger bg-danger-subtle"
+    }.get(status, "") %}
+    <div class="status-summary-item status-{{ status|lower }} {{ status_card_class }}">
+      <span>{{ label }}</span><strong>{{ report.totals[status] }}</strong>
+    </div>
+    {% endfor %}
+  </div>
+
+  {% if report.has_attendance %}
+  <section class="recap-section">
+    <h2 class="h5">Rekapitulasi Kehadiran Siswa</h2>
+    <div class="table-responsive">
+      <table class="table table-sm table-hover align-middle recap-table">
+        <thead>
+          <tr>
+            <th scope="col">No</th><th scope="col">Nama Siswa</th>
+            <th scope="col">Hadir (H)</th><th scope="col">Sakit (S)</th>
+            <th scope="col">Izin (I)</th><th scope="col">Alpa (A)</th>
+            <th scope="col">Total Sesi</th><th scope="col">% Kehadiran</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for student in report.students %}
+          {% set percentage_class = "text-bg-secondary" if student.percentage is none else ("text-bg-success" if student.percentage >= 90 else ("text-bg-warning" if student.percentage >= 80 else "text-bg-danger")) %}
+          <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ student.name }}</td>
+            <td>{{ student.counts.H }}</td><td>{{ student.counts.S }}</td>
+            <td>{{ student.counts.I }}</td><td>{{ student.counts.A }}</td>
+            <td>{{ student.total }}</td>
+            <td><span class="badge {{ percentage_class }}">{{ student.percentage_label }}</span></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="recap-section mt-4">
+    <h2 class="h5">Keaktifan Pengisian Presensi per Mata Pelajaran</h2>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+      {% for item in report.subject_summaries %}
+      <div class="col">
+        <article class="card h-100">
+          <div class="card-body">
+            <h3 class="h6 card-title">{{ item.subject }}</h3>
+            <p class="small text-muted mb-2">{{ item.sessions }} pertemuan diisi</p>
+            <div class="row g-2" aria-label="Ringkasan status {{ item.subject }}">
+              <div class="col-6"><span class="badge text-bg-success w-100 text-start">H : {{ item.counts.H }}</span></div>
+              <div class="col-6"><span class="badge text-bg-primary w-100 text-start">S : {{ item.counts.S }}</span></div>
+              <div class="col-6"><span class="badge text-bg-warning w-100 text-start">I : {{ item.counts.I }}</span></div>
+              <div class="col-6"><span class="badge text-bg-danger w-100 text-start">A : {{ item.counts.A }}</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% else %}
+  <div class="alert alert-light border mt-4 text-center py-4" role="status">
+    {% if report.class_shift_mismatch %}
+    Kelas {{ report.selected_class }} tidak memiliki jadwal shift {{ report.shift }}.
+    {% else %}
+    Belum ada presensi yang tersimpan pada bulan ini.
+    {% endif %}
+  </div>
+  {% endif %}
+  {% else %}
+  <form method="get" class="feature-filters">
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-date">Tanggal</label>
+      <input class="form-control" type="date" id="filter-date" name="date" value="{{ report_date.isoformat() }}">
+    </div>
+    {% if active_role == "ADMIN" %}
+    <div class="feature-filter-field">
+      <label class="form-label mb-0" for="filter-class">Kelas</label>
+      <select class="form-select" id="filter-class" name="class">
+        <option value="">Semua kelas</option>
+        {% for school_class in classes %}
+        <option value="{{ school_class.name }}" {{ "selected" if selected_class == school_class.name else "" }}>{{ school_class.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+    <button class="btn btn-emerald" type="submit">Tampilkan</button>
+    <a class="btn btn-outline-success" href="{{ url_for('school.export_attendance_report', date=report_date.isoformat(), **({'class': selected_class} if active_role == 'ADMIN' and selected_class else {})) }}">Unduh CSV</a>
+    <a class="btn btn-outline-danger" href="{{ url_for('school.export_attendance_report_pdf', date=report_date.isoformat(), **({'class': selected_class} if active_role == 'ADMIN' and selected_class else {})) }}">Unduh PDF tanggal ini</a>
+    {% if active_role == "WALI_KELAS" %}
+    <a class="btn btn-outline-success" href="{{ url_for('school.export_class_attendance_workbook') }}">Unduh XLSX kelas</a>
+    <a class="btn btn-outline-danger" href="{{ url_for('school.export_class_attendance_pdf') }}">Unduh PDF seluruh rekap kelas</a>
+    <a class="btn btn-outline-primary" href="{{ url_for('school.export_class_attendance_csv') }}">Unduh CSV kelas</a>
+    {% elif selected_class %}
+    <a class="btn btn-outline-success" href="{{ url_for('school.export_class_attendance_workbook', **{'class': selected_class}) }}">Unduh XLSX {{ selected_class }}</a>
+    <a class="btn btn-outline-danger" href="{{ url_for('school.export_class_attendance_pdf', **{'class': selected_class}) }}">Unduh PDF seluruh rekap kelas</a>
+    <a class="btn btn-outline-primary" href="{{ url_for('school.export_class_attendance_csv', **{'class': selected_class}) }}">Unduh CSV {{ selected_class }}</a>
+    {% endif %}
+  </form>
+
+  <div class="status-summary">
+    {% for status, label in status_names.items() %}
+    <div class="status-summary-item status-{{ status|lower }}"><span>{{ label }}</span><strong>{{ totals[status] }}</strong></div>
+    {% endfor %}
+  </div>
+
+  {% for attendance_session in sessions %}
+  <details class="attendance-session">
+    <summary>
+      <span>{{ attendance_session.class_name }} · {{ attendance_session.subject }}</span>
+      <span>{{ attendance_session.shift }} · {{ attendance_session.start_time }}–{{ attendance_session.end_time }}</span>
+      <span>{{ attendance_session.students|length }} siswa</span>
+    </summary>
+    <div class="table-responsive">
+      <table class="table table-sm align-middle mb-0">
+        <thead><tr><th scope="col">NIS</th><th scope="col">Nama</th><th scope="col">Status</th></tr></thead>
+        <tbody>
+        {% for student in attendance_session.students %}
+        <tr><td>{{ student.nis }}</td><td>{{ student.name }}</td><td><span class="status-code status-{{ student.status|lower }}">{{ status_names.get(student.status, student.status) }}</span></td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </details>
+  {% else %}
+  <div class="alert alert-light border mt-4">Belum ada presensi yang tersimpan untuk tanggal ini.</div>
+  {% endfor %}
+  {% endif %}
+</section>
+{% endblock %}

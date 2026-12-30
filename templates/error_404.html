@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}Halaman Tidak Ditemukan | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block content %}
+<section class="auth-card compact-card auth-state-card">
+  <span class="auth-page-icon">{{ icon("search") }}</span>
+  <h1 class="h3">Halaman tidak ditemukan</h1>
+  <p class="muted">Alamat yang dibuka mungkin sudah berubah atau tidak tersedia.</p>
+  <a class="btn btn-emerald" href="{{ url_for('index') }}">{{ icon("chevron-left") }} Kembali</a>
+</section>
+{% endblock %}

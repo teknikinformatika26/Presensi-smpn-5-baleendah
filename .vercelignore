@@ -1,0 +1,10 @@
+.env
+.env.*
+.venv/
+venv/
+instance/
+__pycache__/
+.pytest_cache/
+tests/
+data/referensi_resmi/
+data/*.pdf

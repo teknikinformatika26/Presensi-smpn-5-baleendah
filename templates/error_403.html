@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}Akses Ditolak | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block content %}
+<section class="auth-card compact-card auth-state-card" role="alert">
+  <span class="auth-page-icon is-error">{{ icon("shield") }}</span>
+  <h1 class="h3">Akses ditolak</h1>
+  <p>{{ error_message or "Akun Anda tidak memiliki izin untuk membuka halaman ini." }}</p>
+  <a class="btn btn-emerald" href="{{ url_for('index') }}">{{ icon("chevron-left") }} Kembali</a>
+</section>
+{% endblock %}

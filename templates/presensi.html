@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}Jadwal Mengajar | SMP Negeri 5 Baleendah{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/school.css') }}?v=20261227">
+{% endblock %}
+{% block content %}
+<section class="school-feature attendance-page">
+  {% if not selected_date_is_school_day %}
+  <div class="alert alert-warning" role="status">
+    Jadwal pada tanggal {{ selected_date.strftime("%d-%m-%Y") }} tidak aktif{% if selected_date_holiday_name %}: {{ selected_date_holiday_name }}{% elif selected_date.isoweekday() > 5 %}: akhir pekan{% endif %}. Presensi tidak dapat disimpan.
+  </div>
+  {% endif %}
+
+  <form class="filter-panel" method="get" action="{{ url_for('school.attendance') }}">
+    <div><label for="filter-day">{{ icon("calendar") }} Hari mengajar</label><select class="form-select" id="filter-day" name="day">{% for option in day_filter_options %}<option value="{{ option.value }}" {% if option.value == selected_day %}selected{% endif %}>{{ option.label }}</option>{% endfor %}</select><div class="form-text"></div></div>
+    <div><label for="filter-shift">{{ icon("clock") }} Shift</label><select class="form-select" id="filter-shift" name="shift"><option value="">Semua shift</option><option value="PAGI" {% if selected_shift == 'PAGI' %}selected{% endif %}>Pagi</option><option value="SIANG" {% if selected_shift == 'SIANG' %}selected{% endif %}>Siang</option></select></div>
+    <div class="attendance-filter-actions"><button class="btn btn-emerald" type="submit">{{ icon("check") }} Terapkan filter</button><a class="btn btn-outline-secondary" href="{{ url_for('school.attendance') }}">Reset</a></div>
+  </form>
+
+  <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+    <div><h2 class="h5 mb-1">{{ day_name }} · {{ selected_date.strftime("%d-%m-%Y") }}</h2><p class="muted small mb-0">{{ class_groups|length }} kelas · {{ slots|length }} sesi jadwal</p></div>
+  </div>
+
+  {% if not is_today_school_day %}
+  {% endif %}
+
+  {% for group in class_groups %}
+  <section class="attendance-class">
+    <header class="attendance-class-head"><div><h3 class="h5 mb-1">Kelas {{ group.name }}</h3><span class="muted small">{{ group.slots|length }} sesi pada {{ day_name }}</span></div><span class="badge text-bg-light border">{{ group.slots[0].shift }}</span></header>
+    {% for slot in group.slots %}
+    <div class="attendance-slot">
+      <div class="slot-time">{{ icon("clock") }} {{ slot.time_label }}</div>
+      <div><span class="badge text-bg-success">{{ slot.shift }}</span><div class="muted small">{{ slot.period_label }}</div></div>
+      <div class="slot-subject"><strong>{{ icon("book") }} {{ slot.subject }}</strong></div>
+      <div class="slot-status">{% if slot.submitted and not slot.editable %}<span class="badge text-bg-primary">Tersimpan · {{ slot.saved_count }} siswa · Mode lihat</span>{% elif slot.submitted %}<span class="badge text-bg-primary">Tersimpan · {{ slot.saved_count }} siswa</span>{% elif slot.editable %}<span class="badge text-bg-warning">Sedang Berlangsung</span>{% elif not selected_date_is_school_day %}<span class="badge text-bg-secondary">Mode lihat · Libur</span>{% else %}<span class="badge text-bg-secondary">Mode lihat</span>{% endif %}</div>
+      <div class="slot-action">{% if slot.editable %}<a class="btn btn-sm btn-emerald" href="{{ url_for('school.take_attendance', schedule_id=slot.access_schedule_id|string, date=selected_date.isoformat()) }}">{{ icon("edit") }} Edit</a>{% elif slot.submitted %}<a class="btn btn-sm btn-outline-secondary" href="{{ url_for('school.take_attendance', schedule_id=slot.access_schedule_id|string, date=selected_date.isoformat()) }}">{{ icon("eye") }}</a>{% else %}<a class="btn btn-sm btn-outline-secondary" href="{{ url_for('school.take_attendance', schedule_id=slot.access_schedule_id|string, date=selected_date.isoformat()) }}">{{ icon("eye") }} </a>{% endif %}</div>
+    </div>
+    {% endfor %}
+  </section>
+  {% else %}
+  <div class="alert alert-light border">Tidak ada jadwal atau penugasan mengajar untuk hari dan shift yang dipilih.</div>
+  {% endfor %}
+</section>
+{% if refresh_after_ms is not none %}
+<script>
+window.setTimeout(function () {
+  window.location.reload();
+}, {{ refresh_after_ms|int }});
+</script>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,487 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+
+{% block title %}Dashboard | Presensi SMP Negeri 5 Baleendah{% endblock %}
+{% block body_class %}dashboard-page{% endblock %}
+{% block main_class %}dashboard-main{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/dashboard-calendar.css') }}?v=20261227">
+{% endblock %}
+
+{% block content %}
+{% set total_siswa = stats.get('total_siswa', 726) %}
+{% set total_kelas = stats.get('total_kelas', 19) %}
+{% set hadir = stats.get('hadir', 0) %}
+{% set sakit = stats.get('sakit', 0) %}
+{% set izin = stats.get('izin', 0) %}
+{% set alpa = stats.get('alpa', 0) %}
+{% set total_presensi = hadir + sakit + izin + alpa %}
+{% set persentase_hadir = ((hadir / total_presensi * 100) if total_presensi else 0) %}
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="sidebar-logo">
+                <img src="{{ url_for('static', filename='img/logo_sekolah_compact.png') }}"
+                     alt="Logo SMP Negeri 5 Baleendah">
+            </div>
+
+            <div class="brand-text">
+                <strong>Sistem Presensi</strong>
+                <span>Mata Pelajaran</span>
+                <small>SMP Negeri 5 Baleendah</small>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="{{ url_for('index') }}" class="sidebar-link active">
+                {{ icon("home", "nav-icon") }}
+                <span>Dashboard</span>
+            </a>
+
+            {% if active_role == "GURU" %}
+            <a href="{{ url_for('school.attendance') }}" class="sidebar-link">
+                {{ icon("check", "nav-icon") }}
+                <span>Presensi</span>
+            </a>
+
+            <a href="{{ url_for('school.schedules') }}" class="sidebar-link">
+                {{ icon("calendar", "nav-icon") }}
+                <span>Jadwal Pelajaran</span>
+            </a>
+            {% endif %}
+
+            {% if active_role == "WALI_KELAS" %}
+            <a href="{{ url_for('school.students') }}" class="sidebar-link">
+                {{ icon("student", "nav-icon") }}
+                <span>Daftar Siswa</span>
+            </a>
+
+            <a href="{{ url_for('school.schedules') }}" class="sidebar-link">
+                {{ icon("calendar", "nav-icon") }}
+                <span>Jadwal Pelajaran</span>
+            </a>
+
+            <a href="{{ url_for('school.attendance_report') }}" class="sidebar-link">
+                {{ icon("report", "nav-icon") }}
+                <span>Rekap Kehadiran</span>
+            </a>
+            {% endif %}
+
+            <a href="{{ url_for('auth.profile') }}" class="sidebar-link">
+                {{ icon("profile", "nav-icon") }}
+                <span>Profil Saya</span>
+            </a>
+
+            {% if active_role == "ADMIN" %}
+            <a href="{{ url_for('auth.admin_accounts') }}" class="sidebar-link">
+                {{ icon("settings", "nav-icon") }}
+                <span>Kelola Akun</span>
+            </a>
+
+            <a href="{{ url_for('school.schedules') }}" class="sidebar-link">
+                {{ icon("calendar", "nav-icon") }}
+                <span>Jadwal Pelajaran</span>
+            </a>
+
+            <a href="{{ url_for('school.students') }}" class="sidebar-link">
+                {{ icon("student", "nav-icon") }}
+                <span>Data Siswa</span>
+            </a>
+
+            <a href="{{ url_for('school.attendance_report') }}" class="sidebar-link">
+                {{ icon("report", "nav-icon") }}
+                <span>Rekap Kehadiran</span>
+            </a>
+            {% endif %}
+        </nav>
+
+        <div class="sidebar-profile">
+            <span class="sidebar-profile-avatar" aria-hidden="true">{{ current_user.username[:1]|upper }}</span>
+            <span class="sidebar-profile-copy">
+                <strong>{{ display_name|default(current_user.username, true) }}</strong>
+                <span>{{ {"GURU": "Guru", "WALI_KELAS": "Wali Kelas", "ADMIN": "Administrasi"}.get(active_role, "Pengguna") }}</span>
+            </span>
+        </div>
+
+        <div class="sidebar-bottom">
+            <form action="{{ url_for('auth.logout') }}" method="post">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <button type="submit" class="sidebar-link logout-link">
+                    {{ icon("logout", "nav-icon") }}
+                    <span>Keluar</span>
+                </button>
+            </form>
+        </div>
+    </aside>
+
+
+    <!-- AREA KONTEN -->
+    <main class="dashboard-content">
+
+        <!-- HEADER -->
+        <header class="top-header">
+
+            <button type="button" class="mobile-menu-button"
+                    id="mobile-menu-button" aria-label="Buka menu" aria-expanded="false" aria-controls="sidebar">
+                {{ icon("menu") }}
+            </button>
+
+            <div class="welcome-area">
+                <div class="welcome-avatar">
+                    {% if profile_photo_url %}
+                    <img src="{{ profile_photo_url }}" alt="Foto profil {{ display_name }}">
+                    {% else %}
+                    {{ icon("teacher") }}
+                    {% endif %}
+                </div>
+                <div>
+                    <span id="current-date" class="dashboard-date">Memuat tanggal...</span>
+                    <h1>HALLO, {{ display_name|default(current_user.username) }}!</h1>
+                    <p>Selamat datang di dashboard Sistem Presensi Mata Pelajaran</p>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <div class="clock-calendar">
+                    <div class="clock-icon">{{ icon("calendar") }}</div>
+                    <div>
+                        <strong>{{ semester_label }}</strong>
+                        <span id="digital-clock" class="visually-hidden">00:00:00</span>
+                    </div>
+                </div>
+
+                <button type="button" class="theme-button" id="dashboard-theme"
+                        title="Ganti tema" aria-label="Ganti tema">
+                    {{ icon("sun") }}
+                </button>
+            </div>
+        </header>
+
+        {% set ongoing_sessions = pending_attendance|selectattr("state", "equalto", "Sedang berlangsung")|list %}
+        {% if ongoing_sessions %}
+        <article class="ongoing-attendance-card" aria-label="Presensi yang sedang berlangsung">
+            <div class="ongoing-attendance-copy">
+                <span class="ongoing-attendance-kicker">Sedang berlangsung</span>
+                <strong>{{ ongoing_sessions[0].class_name }} · {{ ongoing_sessions[0].subject }}</strong>
+                <span>{{ ongoing_sessions[0].start_time }}–{{ ongoing_sessions[0].end_time }} · Shift {{ ongoing_sessions[0].shift|title }}</span>
+            </div>
+            <a class="ongoing-attendance-action" href="{{ url_for('school.attendance') }}">
+                Isi presensi sekarang {{ icon("chevron-right") }}
+            </a>
+        </article>
+        {% endif %}
+
+
+        <!-- KARTU STATISTIK -->
+        <section class="statistics-grid">
+
+            <article class="stat-card stat-students">
+                <div class="stat-icon">{{ icon("student") }}</div>
+                <div class="stat-information">
+                    <span>Total Siswa</span>
+                    <strong>{{ total_siswa }}</strong>
+                    <small>Peserta didik terdaftar</small>
+                </div>
+                <div class="stat-decoration">{{ icon("arrow-up-right") }}</div>
+            </article>
+
+            <article class="stat-card stat-classes">
+                <div class="stat-icon">{{ icon("building") }}</div>
+                <div class="stat-information">
+                    <span>Total Kelas</span>
+                    <strong>{{ total_kelas }}</strong>
+                    <small>Kelas aktif</small>
+                </div>
+                <div class="stat-decoration">{{ icon("student") }}</div>
+            </article>
+
+            <article class="stat-card stat-shifts">
+                <div class="stat-icon">{{ icon("clock") }}</div>
+                <div class="stat-information">
+                    <span>Shift</span>
+                    <strong>2</strong>
+                    <small>Pagi &amp; Siang</small>
+                </div>
+                <div class="stat-decoration">{{ icon("clock") }}</div>
+            </article>
+
+        </section>
+
+
+        <section class="teacher-overview-grid" aria-label="Ringkasan kelas dan kehadiran">
+            <div class="teacher-overview-column">
+                <article class="panel classes-panel" id="kelas">
+                    <div class="panel-heading">
+                        <div class="panel-title">
+                            <span class="heading-icon">{{ icon("building") }}</span>
+                            <h2>Daftar Kelas</h2>
+                        </div>
+                        <a class="small-label" href="{{ url_for('school.schedules') }}">Jadwal {{ icon("chevron-right") }}</a>
+                    </div>
+
+                    <div class="class-grid" id="kelas-list">
+                        {% for tingkat, jumlah in [('7', 6), ('8', 7), ('9', 6)] %}
+                            {% for nomor in range(65, 65 + jumlah) %}
+                            <a href="#kelas-{{ tingkat }}{{ chr(nomor) }}"
+                               class="class-item">
+                                {{ tingkat }}{{ chr(nomor) }}
+                            </a>
+                            {% endfor %}
+                        {% endfor %}
+                    </div>
+                </article>
+
+                <article class="panel calendar-panel">
+                    <div class="panel-heading">
+                        <div class="panel-title">
+                            <span class="heading-icon">{{ icon("calendar") }}</span>
+                            <h2>Kalender {{ calendar_month_label }}</h2>
+                        </div>
+                    </div>
+                    <div class="calendar-grid" aria-label="Kalender bulanan">
+                        {% for day_name in ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"] %}
+                        <span class="calendar-day-name">{{ day_name }}</span>
+                        {% endfor %}
+                        {% for week in calendar_weeks %}
+                            {% for day in week %}
+                                {% if day %}
+                        <span class="calendar-date{% if day.is_weekend %} weekend{% endif %}{% if day.holiday_name %} holiday{% endif %}{% if day.is_today %} today{% endif %}"
+                              {% if day.holiday_name %}title="Libur: {{ day.holiday_name }}" aria-label="{{ day.day }}: {{ day.holiday_name }}"{% endif %}>{{ day.day }}</span>
+                                {% else %}
+                        <span class="calendar-date empty" aria-hidden="true"></span>
+                                {% endif %}
+                            {% endfor %}
+                        {% endfor %}
+                    </div>
+                    <div class="calendar-legend">
+                        <span><i class="calendar-legend-weekend"></i>Akhir pekan</span>
+                        <span><i class="calendar-legend-holiday"></i>Hari libur</span>
+                        <span><i class="calendar-legend-today"></i>Hari ini</span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="teacher-overview-column">
+            {% include "_weekly_attendance_chart.html" %}
+
+                <article class="panel shift-panel">
+                    <div class="panel-heading">
+                        <div class="panel-title">
+                            <span class="heading-icon">{{ icon("clock") }}</span>
+                            <h2>Informasi Shift</h2>
+                        </div>
+                    </div>
+                    <div class="shift-cards">
+                        <div class="shift-card morning">
+                            <div class="shift-symbol">{{ icon("sun") }}</div>
+                            <strong>Shift Pagi</strong>
+                            <b>{{ morning_classes }} Kelas</b>
+                            <span>7A – 7F, 9A – 9F</span>
+                        </div>
+                        <div class="shift-card afternoon">
+                            <div class="shift-symbol">{{ icon("sun") }}</div>
+                            <strong>Shift Siang</strong>
+                            <b>{{ afternoon_classes }} Kelas</b>
+                            <span>8A – 8G dan kelas lainnya</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="dashboard-insights-grid" aria-label="Informasi presensi terbaru">
+            <article class="panel activity-panel">
+                <div class="panel-heading">
+                    <div class="panel-title">
+                        <span class="heading-icon">{{ icon("clock") }}</span>
+                        <h2>Aktivitas Terbaru</h2>
+                    </div>
+                    <span class="small-label">5 terbaru</span>
+                </div>
+
+                {% if recent_activities %}
+                <ul class="activity-list">
+                    {% for activity in recent_activities %}
+                    <li class="activity-item">
+                        <span class="activity-marker">{{ icon("check") }}</span>
+                        <div class="activity-details">
+                            <strong>{{ activity.action }}</strong>
+                            <span>{{ activity.class_name }} · {{ activity.subject }}{% if activity.shift %} · Shift {{ activity.shift|title }}{% endif %}</span>
+                            <small>{{ activity.updated_label }} · {{ activity.student_count }} siswa</small>
+                            {% if active_role != "GURU" %}
+                            <small class="activity-status-summary">
+                                Hadir {{ activity.statuses.H }} · Sakit {{ activity.statuses.S }} ·
+                                Izin {{ activity.statuses.I }} · Alpa {{ activity.statuses.A }}
+                            </small>
+                            {% endif %}
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% else %}
+                <div class="dashboard-empty-state">
+                    <span class="empty-state-icon">{{ icon("report") }}</span>
+                    <div class="empty-state-copy">
+                        <strong>Belum ada aktivitas presensi</strong>
+                        <span>Aktivitas pengiriman dan perubahan presensi akan muncul di sini.</span>
+                    </div>
+                    {% if active_role == "GURU" %}
+                    <a class="empty-state-link" href="{{ url_for('school.attendance') }}">Mulai presensi {{ icon("chevron-right") }}</a>
+                    {% else %}
+                    <a class="empty-state-link" href="{{ url_for('school.attendance_report') }}">Lihat rekap {{ icon("chevron-right") }}</a>
+                    {% endif %}
+                </div>
+                {% endif %}
+            </article>
+
+            <article class="panel pending-panel">
+                <div class="panel-heading">
+                    <div class="panel-title">
+                        <span class="heading-icon">{{ icon("alert") }}</span>
+                        <h2>Presensi Hari Ini</h2>
+                    </div>
+                    {% if active_role == "GURU" %}
+                    <a class="small-label" href="{{ url_for('school.attendance') }}">Buka presensi {{ icon("chevron-right") }}</a>
+                    {% else %}
+                    <a class="small-label" href="{{ url_for('school.schedules') }}">Lihat jadwal {{ icon("chevron-right") }}</a>
+                    {% endif %}
+                </div>
+
+                {% if today_holiday_name %}
+                <div class="dashboard-empty-state schedule-empty-state">
+                    <span class="empty-state-icon">{{ icon("calendar") }}</span>
+                    <div class="empty-state-copy">
+                        <strong>Hari ini libur: {{ today_holiday_name }}</strong>
+                        <span>Presensi tidak perlu diisi pada hari libur.</span>
+                    </div>
+                </div>
+                {% elif pending_attendance %}
+                <p class="insight-caption">
+                    {{ pending_attendance_count }} jadwal belum memiliki catatan presensi{% if pending_attendance_count > pending_attendance|length %}; menampilkan 5 teratas{% endif %}.
+                </p>
+                <ul class="pending-list">
+                    {% for item in pending_attendance %}
+                    <li class="pending-item">
+                        <div>
+                            <strong>{{ item.class_name }} · {{ item.subject }}</strong>
+                            <span>{{ item.start_time }}–{{ item.end_time }} · Shift {{ item.shift|title }}</span>
+                        </div>
+                        <span class="schedule-state">{{ item.state }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% elif has_today_schedule %}
+                <div class="dashboard-empty-state success-state">
+                    <span class="empty-state-icon">{{ icon("check") }}</span>
+                    <div class="empty-state-copy">
+                        <strong>Presensi hari ini sudah tercatat</strong>
+                        <span>Semua jadwal yang menjadi tanggung jawab Anda sudah memiliki catatan.</span>
+                    </div>
+                </div>
+                {% else %}
+                <div class="dashboard-empty-state schedule-empty-state">
+                    <span class="empty-state-icon">{{ icon("calendar") }}</span>
+                    <div class="empty-state-copy">
+                        <strong>Tidak ada jadwal KBM hari ini</strong>
+                        {% if upcoming_schedule_day %}
+                        <span>Berikutnya: {{ upcoming_schedule_day.name }}, {{ upcoming_schedule_day.date }}</span>
+                        {% else %}
+                        <span>Belum ada jadwal berikutnya pada kalender KBM.</span>
+                        {% endif %}
+                    </div>
+                    {% if upcoming_schedules %}
+                    <ul class="upcoming-schedule-list">
+                        {% for item in upcoming_schedules %}
+                        <li>
+                            <span>{{ item.start_time }} · {{ item.class_name }} · {{ item.subject }}</span>
+                            <small>Shift {{ item.shift|title }}</small>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                </div>
+                {% endif %}
+            </article>
+        </section>
+
+<div class="sidebar-overlay" id="sidebar-overlay"></div>
+{% endblock %}
+
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/weekly-attendance.js') }}?v=1" defer></script>
+<script>
+function updateClock() {
+    const now = new Date();
+    document.getElementById("digital-clock").textContent =
+        now.toLocaleTimeString("id-ID", {
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: false,
+            timeZone: "Asia/Jakarta"
+        });
+    document.getElementById("current-date").textContent =
+        now.toLocaleDateString("id-ID", {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            year: "numeric",
+            timeZone: "Asia/Jakarta"
+        });
+}
+
+updateClock();
+setInterval(updateClock, 1000);
+
+
+/* MODE GELAP */
+const themeButton = document.getElementById("dashboard-theme");
+
+if (localStorage.getItem("presensi-theme") === "dark") {
+    document.documentElement.dataset.theme = "dark";
+}
+
+themeButton.addEventListener("click", () => {
+    const isDark = document.documentElement.dataset.theme === "dark";
+    const nextTheme = isDark ? "light" : "dark";
+
+    document.documentElement.dataset.theme = nextTheme;
+    localStorage.setItem("presensi-theme", nextTheme);
+});
+
+
+/* SIDEBAR MOBILE */
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("sidebar-overlay");
+const menuButton = document.getElementById("mobile-menu-button");
+
+function closeSidebar() {
+    sidebar.classList.remove("sidebar-open");
+    overlay.classList.remove("show");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Buka menu");
+}
+
+menuButton.addEventListener("click", () => {
+    const opened = sidebar.classList.toggle("sidebar-open");
+    overlay.classList.toggle("show", opened);
+    menuButton.setAttribute("aria-expanded", opened ? "true" : "false");
+    menuButton.setAttribute("aria-label", opened ? "Tutup menu" : "Buka menu");
+});
+
+overlay.addEventListener("click", closeSidebar);
+
+document.querySelectorAll(".sidebar-link").forEach(link => {
+    link.addEventListener("click", () => {
+        if (window.innerWidth <= 900) closeSidebar();
+    });
+});
+</script>
+{% endblock %}

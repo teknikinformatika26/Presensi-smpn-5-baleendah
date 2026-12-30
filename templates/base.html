@@ -1,0 +1,145 @@
+
+{% from "_icons.html" import icon %}
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#0B2349">
+
+    <title>
+        {% block title %}Presensi SMP Negeri 5 Baleendah{% endblock %}
+    </title>
+
+    <link
+        href="{{ url_for('static', filename='css/fonts.css') }}?v=2"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap -->
+    <link
+        href="{{ url_for('static', filename='vendor/bootstrap/bootstrap.min.css') }}?v=5.3.3"
+        rel="stylesheet"
+    >
+
+    <link
+        href="{{ url_for('static', filename='css/theme.css') }}?v=20261227"
+        rel="stylesheet"
+    >
+
+    {% if current_user.is_authenticated %}
+    <link
+        href="{{ url_for('static', filename='css/dashboard.css') }}?v=20261227"
+        rel="stylesheet"
+    >
+    {% endif %}
+
+    {% block styles %}{% endblock %}
+</head>
+
+<body class="{% block body_class %}{% endblock %}{% if current_user.is_authenticated and request.endpoint != 'index' %} app-inner-page{% endif %}">
+
+    <!-- Area Utama -->
+    <main class="{% block main_class %}{% if current_user.is_authenticated and request.endpoint != 'index' %}app-inner-main{% else %}container py-4{% endif %}{% endblock %}">
+
+        {% if current_user.is_authenticated and request.endpoint != 'index' %}
+        <div class="dashboard-layout inner-page-layout">
+            {% include "_app_sidebar.html" %}
+
+            <div class="dashboard-content inner-page-content">
+                <button
+                    type="button"
+                    class="mobile-menu-button inner-page-menu-button"
+                    id="mobile-menu-button"
+                    aria-label="Buka menu"
+                    aria-expanded="false"
+                    aria-controls="sidebar"
+                >{{ icon("menu") }}</button>
+        {% endif %}
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+            <div class="flash-stack" aria-live="polite">
+                {% for category, message in messages %}
+                <div
+                    class="alert alert-{{ category }} alert-dismissible fade show"
+                    role="alert"
+                >
+                    {{ message }}
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="alert"
+                        aria-label="Tutup"
+                    ></button>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        {% endwith %}
+
+        <!-- Konten Halaman -->
+        {% block content %}{% endblock %}
+
+        {% if current_user.is_authenticated and request.endpoint != 'index' %}
+            </div>
+            <div class="sidebar-overlay" id="sidebar-overlay"></div>
+        </div>
+        {% endif %}
+
+    </main>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="{{ url_for('static', filename='vendor/bootstrap/bootstrap.bundle.min.js') }}?v=5.3.3"></script>
+
+    <!-- JavaScript Khusus Halaman -->
+    {% block scripts %}{% endblock %}
+    <script>
+    document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+        const sidebar = document.getElementById("sidebar");
+        const overlay = document.getElementById("sidebar-overlay");
+        const menuButton = document.getElementById("mobile-menu-button");
+        if (!sidebar || !overlay) return;
+        sidebar.classList.remove("sidebar-open");
+        overlay.classList.remove("show");
+        if (menuButton) {
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.setAttribute("aria-label", "Buka menu");
+            menuButton.focus();
+        }
+    });
+
+    {% if current_user.is_authenticated and request.endpoint != 'index' %}
+    const appSidebar = document.getElementById("sidebar");
+    const appOverlay = document.getElementById("sidebar-overlay");
+    const appMenuButton = document.getElementById("mobile-menu-button");
+
+    function closeAppSidebar() {
+        appSidebar.classList.remove("sidebar-open");
+        appOverlay.classList.remove("show");
+        appMenuButton.setAttribute("aria-expanded", "false");
+        appMenuButton.setAttribute("aria-label", "Buka menu");
+    }
+
+    appMenuButton.addEventListener("click", function () {
+        const opened = appSidebar.classList.toggle("sidebar-open");
+        appOverlay.classList.toggle("show", opened);
+        appMenuButton.setAttribute("aria-expanded", opened ? "true" : "false");
+        appMenuButton.setAttribute("aria-label", opened ? "Tutup menu" : "Buka menu");
+    });
+
+    appOverlay.addEventListener("click", closeAppSidebar);
+
+    document.querySelectorAll("#sidebar .sidebar-link").forEach(function (link) {
+        link.addEventListener("click", function () {
+            if (window.innerWidth <= 900) closeAppSidebar();
+        });
+    });
+    {% endif %}
+    </script>
+
+</body>
+</html>
