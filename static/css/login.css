@@ -748,3 +748,159 @@ html[data-theme="dark"] .login-page .flash-stack .alert-success {
         transition: none;
     }
 }
+
+@media (max-width: 768px) {
+    body.login-page,
+    html[data-theme="dark"] body.login-page {
+        display: block;
+        min-height: 100vh;
+        padding: 0;
+        background: linear-gradient(160deg, #0B2144 0%, #183C75 100%);
+    }
+
+    .login-page .login-main {
+        display: block;
+        width: 100%;
+        min-height: 100vh;
+        padding: 0;
+    }
+
+    .login-page .login-layout {
+        position: relative;
+        display: flex;
+        width: 100%;
+        min-height: 100vh;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        overflow: hidden;
+        padding: 28px 22px 190px;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    .login-page .login-brand-panel {
+        display: contents;
+    }
+
+    .login-page .login-brand-content {
+        order: 1;
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .login-page .login-logo-wrapper {
+        width: 92px;
+        height: 92px;
+        margin: 0 0 14px;
+    }
+
+    .login-page .login-logo {
+        width: 74px;
+        height: 74px;
+    }
+
+    .login-page .login-brand-content h1 {
+        color: #FFFFFF;
+        font-size: 30px;
+    }
+
+    .login-page .login-brand-content h1 + h1 {
+        margin-top: 5px;
+        font-size: 17px;
+        line-height: 1.3;
+    }
+
+    .login-page .school-illustration {
+        position: absolute;
+        z-index: 1;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        display: block;
+        width: 100%;
+        height: 190px;
+        min-height: 0;
+    }
+
+    .login-page .login-form-panel {
+        z-index: 2;
+        order: 2;
+        display: block;
+        width: 100%;
+        flex: none;
+        min-height: 0;
+        margin: 26px 0 0;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    .login-page .theme-toggle,
+    .login-page .login-form-wrap h2,
+    .login-page .role-options,
+    .login-page .login-field-label {
+        display: none;
+    }
+
+    .login-page .login-form-wrap {
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .login-page .login-form {
+        text-align: left;
+    }
+
+    .login-page .login-field {
+        margin-bottom: 12px;
+    }
+
+    .login-page .login-input,
+    .login-page #username,
+    .login-page #password {
+        min-height: 50px;
+        border-radius: 14px !important;
+        color: #0F172A !important;
+        background: #F0F4FF !important;
+    }
+
+    .login-page .login-options {
+        margin: 6px 0 14px;
+    }
+
+    .login-page .remember-label,
+    .login-page .login-options a {
+        color: #FFFFFF;
+    }
+
+    .login-page .login-options a {
+        font-size: 13px;
+    }
+
+    .login-page .login-submit {
+        min-height: 50px;
+        border-radius: 999px;
+        background: linear-gradient(110deg, #3B82F6, #2563EB);
+        box-shadow: none;
+    }
+
+    .login-page .login-footer {
+        margin-top: 18px;
+        padding-top: 0;
+        border-top: 0;
+        color: rgba(255, 255, 255, .72);
+    }
+
+    .login-page .login-footer strong,
+    html[data-theme="dark"] .login-page .login-footer strong {
+        color: #FFFFFF;
+    }
+}
