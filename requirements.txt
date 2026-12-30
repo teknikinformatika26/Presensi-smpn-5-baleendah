@@ -1,5 +1,8 @@
 Flask
-pymongo
+click
+pymongo[srv]
 python-dotenv
-Flask-Login
-Flask-WTF
+Werkzeug
+Pillow
+openpyxl
+reportlab
