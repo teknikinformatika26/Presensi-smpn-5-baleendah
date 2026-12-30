@@ -1,10 +1,8 @@
 Flask
-Flask-Login
-Flask-WTF
-WTForms
+click
 pymongo[srv]
 python-dotenv
+Werkzeug
+Pillow
 openpyxl
 reportlab
-Pillow
-tzdata
