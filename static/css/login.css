@@ -845,9 +845,36 @@ html[data-theme="dark"] .login-page .flash-stack .alert-success {
 
     .login-page .theme-toggle,
     .login-page .login-form-wrap h2,
-    .login-page .role-options,
     .login-page .login-field-label {
         display: none;
+    }
+
+    .login-page .role-options {
+        display: flex;
+        width: 100%;
+        gap: 4px;
+        padding: 3px;
+        border-color: rgba(255, 255, 255, .28);
+        background: rgba(255, 255, 255, .1);
+    }
+
+    .login-page .role-option {
+        flex: 1 1 0;
+        min-width: 0;
+        color: #E2E8F0;
+        white-space: nowrap;
+    }
+
+    .login-page .role-option:hover:not(:disabled) {
+        color: #FFFFFF;
+        background: rgba(255, 255, 255, .14);
+    }
+
+    .login-page .role-option.is-selected {
+        border-color: #60A5FA;
+        color: #FFFFFF;
+        background: #2563EB;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, .2);
     }
 
     .login-page .login-form-wrap {
